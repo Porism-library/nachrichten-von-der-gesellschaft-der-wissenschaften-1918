@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1918, 1918. -->
+<!-- Catalog record: books/nachrichten-von-der-gesellschaft-der-wissenschaften-1918.yml.  Scan: internet-archive akademie-der-wissenschaften-zu-goettingen-nachrichten-2_1918. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-nachrichten-von-der-gesellschaft-der-wissenschaften-1918">
+        <title>Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1918</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Register über die Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen. Mathematisch-physikalische Klasse aus dem Jahre 1918, printed pages III-IV -->
+            <xi:include href="entries/register.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Über die Rekristallisation in Metallen, printed pages 1-11 -->
+        <xi:include href="entries/tammann-1918.ptx"/>
+        <!-- Original: Ottrelith- und Karpholith-Schiefer aus dem Harz, printed pages 12-20 -->
+        <xi:include href="entries/mugge-1918.ptx"/>
+        <!-- Original: Über die Verteilung der quadratischen Reste und Nichtreste, printed pages 21-29 -->
+        <xi:include href="entries/polya-1918.ptx"/>
+        <!-- Original: Einige Bemerkungen zu der vorstehenden Arbeit des Herrn G. Pólya: Über die Verteilung der quadratischen Reste und Nichtreste, printed pages 30-36 -->
+        <xi:include href="entries/schur-1918.ptx"/>
+        <!-- Original: Invarianten beliebiger Differentialausdrücke, printed pages 37-44 -->
+        <xi:include href="entries/noether-1918.ptx"/>
+        <!-- Original: Kontinuitätsbeweis des Fundamentalsatzes der Algebra, printed pages 45-53 -->
+        <xi:include href="entries/koebe-1918.ptx"/>
+        <!-- Original: Zur Geometrie der automorphen Fundamentalgruppen, printed pages 54-56 -->
+        <xi:include href="entries/koebe-1918-2.ptx"/>
+        <!-- Original: Begründung der Kontinuitätsmethode im Gebiete der konformen Abbildung und Uniformisierung (Voranzeige. Dritte Mitteilung.), printed pages 57-59 -->
+        <xi:include href="entries/koebe-1918-3.ptx"/>
+        <!-- Original: Zur konformen Abbildung unendlich-vielfach zusammenhängender schlichter Bereiche auf Schlitzbereiche, printed pages 60-71 -->
+        <xi:include href="entries/koebe-1918-4.ptx"/>
+        <!-- Original: Über die Löslichkeit von Wasserstoff in Palladiummischkristallen, printed pages 72-78 -->
+        <xi:include href="entries/tammann-1918-2.ptx"/>
+        <!-- Original: Abschätzungen von Charaktersummen, Einheiten und Klassenzahlen, printed pages 79-97 -->
+        <xi:include href="entries/landau-1918.ptx"/>
+        <!-- Original: Bestimmung der Grösse und der inneren Struktur von Kolloidteilchen mittels Röntgenstrahlen, printed pages 98-100 -->
+        <xi:include href="entries/scherrer-1918.ptx"/>
+        <!-- Original: Atombau, printed pages 101-120 -->
+        <xi:include href="entries/debye-1918.ptx"/>
+        <!-- Original: Struktur und Elastizitätstheorie regulärer Kristalle I, printed pages 121-152 -->
+        <xi:include href="entries/voigt-1918.ptx"/>
+        <!-- Original: Struktur und Elastizitätstheorie regulärer Kristalle II, printed pages 153-170 -->
+        <xi:include href="entries/voigt-1918-2.ptx"/>
+        <!-- Original: Über die Differentialgesetze für die Erhaltung von Impuls und Energie in der Einsteinschen Gravitationstheorie, printed pages 171-189 -->
+        <xi:include href="entries/klein-1918.ptx"/>
+        <!-- Original: Über die Verteilungen zweier Atomarten in den regulären Frankenheim-Bravaisschen Raumgittern, printed pages 190-234 -->
+        <xi:include href="entries/tammann-1918-3.ptx"/>
+        <!-- Original: Invariante Variationsprobleme, printed pages 235-257 -->
+        <xi:include href="entries/noether-1918-2.ptx"/>
+        <!-- Original: Über das meteorische Nickel-Eisen und den Polymorphismus von Kohlenstoff-Eisen, printed pages 258-266 -->
+        <xi:include href="entries/tammann-1918-4.ptx"/>
+        <!-- Original: Über die Wirkung farbigen Lichtes auf Puppen und Falter von Pieris brassicae und die Beschaffenheit der unbeeinflußten Nachkommen (Vorläufige Mitteilung), printed pages 267-276 -->
+        <xi:include href="entries/durken-1918.ptx"/>
+        <!-- Original: Über imaginär-quadratische Zahlkörper mit gleicher Klassenzahl, printed pages 277-284 -->
+        <xi:include href="entries/landau-1918-2.ptx"/>
+        <!-- Original: Über die Klassenzahl imaginär-quadratischer Zahlkörper, printed pages 285-295 -->
+        <xi:include href="entries/landau-1918-3.ptx"/>
+        <!-- Original: Über den atomistischen Aufbau nichtmetallischer Mischkristalle, printed pages 296-318 -->
+        <xi:include href="entries/tammann-1918-5.ptx"/>
+        <!-- Original: Interpolation und konforme Abbildung, printed pages 319-331 -->
+        <xi:include href="entries/fejer-1918.ptx"/>
+        <!-- Original: Über isomere Legierungen, printed pages 332-350 -->
+        <xi:include href="entries/tammann-1918-6.ptx"/>
+        <!-- Original: Über Änderungen im chemischen Verhalten von Metallen und ihren Mischkristallen durch mechanische Bearbeitung, printed pages 351-361 -->
+        <xi:include href="entries/tammann-1918-7.ptx"/>
+        <!-- Original: Über Hauptformen der Orogenese und ihre Verknüpfung, printed pages 362-393 -->
+        <xi:include href="entries/stille-1918.ptx"/>
+        <!-- Original: Über die Integralform der Erhaltungssätze und die Theorie der räumlich-geschlossenen Welt, printed pages 394-423 -->
+        <xi:include href="entries/klein-1918-2.ptx"/>
+        <!-- Original: Eine neue Methode zur Messung der Elastizitätskonstanten von Kristallen und ihre Anwendung zur Gewinnung der Elastizitätskonstanten von Zinkblende, printed pages 424-450 -->
+        <xi:include href="entries/voigt-1918-3.ptx"/>
+        <!-- Original: Tragflügeltheorie. I. Mitteilung, printed pages 451-477 -->
+        <xi:include href="entries/prandtl-1918.ptx"/>
+        <!-- Original: Verallgemeinerung eines Pólyaschen Satzes auf algebraische Zahlkörper, printed pages 478-488 -->
+        <xi:include href="entries/landau-1918-4.ptx"/>
+        <!-- Original: Materialien für eine wissenschaftliche Biographie von Gauss. VI. Die Wechselwirkung zwischen Zahlenrechnen und Zahlentheorie bei C. F. Gauss, printed pages 1-46 -->
+        <xi:include href="entries/maennchen-1918.ptx"/>
+
+    </book>
+</pretext>
