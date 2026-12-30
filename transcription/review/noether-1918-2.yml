@@ -1,0 +1,425 @@
+entry: noether-1918-2
+decisions:
+  - pdf_page: 240
+    where: "§ 1, first paragraph: 'differentieerbar'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'differentieerbar'
+    corrected: 'differentiierbar'
+    prints: '"differentieerbar"'
+    means: '"differentiierbar"'
+    note: "the page prints 'differen-tieerbar'; the next paragraph prints 'differen-tiierbar'. The old as-printed comment was taken out"
+
+  - pdf_page: 243
+    where: "Satz II, last line: 'auch hier gilt die Umkehrung'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the 300 dpi zoom shows 'hjer'; the transcription had silently written 'hier'. Restored to 'hjer' and marked for correction (see the next decision)"
+
+  - pdf_page: 243
+    where: "Satz II, last line: 'hjer'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'hjer'
+    corrected: 'hier'
+    prints: '"hjer"'
+    means: '"hier"'
+    note: "a j for an i, clear at 300 dpi"
+
+  - pdf_page: 243
+    where: "sentence after Satz II: no punctuation after 'beider Sätze'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the transcription keeps the page, which has no mark at the end of the line. A colon and a semicolon would both work, so it is not a certain slip. The as-printed comment stays and there is no correction"
+
+  - pdf_page: 247
+    where: "§ 2, display (14), left side"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\sum \psi_i \delta u_i =</mrow>'
+    corrected: '\sum \psi_i \bar{\delta} u_i =</mrow>'
+    prints: '$\sum \psi_i \delta u_i$'
+    means: '$\sum \psi_i \bar{\delta} u_i$'
+    reason: '(14) rewrites the expansion of $\sum \psi_i \bar{\delta} u_i$ given just before it, and § 4 cites it as the transformation that leads to $\sum \psi_i \bar{\delta} u_i = \operatorname{Div}\Gamma$.'
+    note: "no bar shows over the δ even at full zoom; the display before (14) and the restatement on PDF 251 both have δ̄u_i"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 247
+    where: "§ 2, display (14), sign factor of the last term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '(-1^{\sigma})'
+    corrected: '(-1)^{\sigma}'
+    prints: '$(-1^{\sigma})$'
+    means: '$(-1)^{\sigma}$'
+    reason: 'The identity for partial integration gives the factor $(-1)^{\tau}$, and the same term in [[noether-1918-2-eq-15]] and [[noether-1918-2-eq-16]] has $(-1)^{\sigma}$.'
+    note: "the zoom shows the exponent inside the bracket; (15) and (16) print (−1)^σ"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 247
+    where: "§ 2, display (15), superscript of c_i"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "the zoom shows a faint, broken superscript in the shape of a damaged (λ). (λ) is kept, which the sense needs (cf. (14), (16)), and a comment now records the broken print, as already done at (16)"
+
+  - pdf_page: 248
+    where: "§ 3, display (17), first equation"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '\frac{dx}{dt} = \Delta x_i'
+    corrected: '\frac{dx_i}{dt} = \Delta x_i'
+    prints: '$\frac{dx}{dt}$'
+    means: '$\frac{dx_i}{dt}$'
+    reason: 'The right side is $\Delta x_i$, and the same system on page 247 has $\frac{dx_i}{dt} = \Delta x_i$.'
+    note: "confirmed at 300 dpi"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 248
+    where: "§ 3, display (17), initial condition"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'x_i = y \\'
+    corrected: 'x_i = y_i \\'
+    prints: '$x_i = y$'
+    means: '$x_i = y_i$'
+    reason: 'The condition is set for each coordinate, like $u_i = v_i$ below it, and the same system on page 247 has $x_i = y_i$.'
+    note: "confirmed at 300 dpi"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 248
+    where: "§ 3, after (17): 'ϱ Parameter a_1 … a_∂'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: 'a_1 \ldots a_{\partial}'
+    corrected: 'a_1 \ldots a_{\varrho}'
+    prints: '$a_1 \ldots a_{\partial}$'
+    means: '$a_1 \ldots a_{\varrho}$'
+    reason: 'The sentence counts $\varrho$ parameters, namely $t\varepsilon_1, \ldots, t\varepsilon_{\varrho}$.'
+    note: "the last subscript is clearly ∂-shaped at 300 dpi (a turned or damaged ϱ). The old as-printed comment was taken out; the remark on the semicolon is kept"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 249
+    where: "§ 3, first line: 'Relationeu'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'Relationeu'
+    corrected: 'Relationen'
+    prints: '"Relationeu"'
+    means: '"Relationen"'
+    note: "a turned n; the OCR and the page agree"
+
+  - pdf_page: 249
+    where: "§ 3: 'Da die Lagrangeschen Ausdrück einer Divergenz'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'Da die Lagrangeschen Ausdrück'
+    corrected: 'Da die Lagrangeschen Ausdrücke'
+    prints: '"Ausdrück"'
+    means: '"Ausdrücke"'
+    note: "final e dropped"
+
+  - pdf_page: 249
+    where: "§ 3: 'ein Integral über ein Divergenz'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'ein Randintegral, d. h. ein Integral über ein'
+    corrected: 'ein Randintegral, d. h. ein Integral über eine'
+    prints: '"über ein Divergenz"'
+    means: '"über eine Divergenz"'
+    note: "Divergenz is feminine, and the same phrase elsewhere in the article reads 'über eine Divergenz'. Only 'eine' works. A CORRECTED comment was added"
+
+  - pdf_page: 250
+    where: "§ 4, first paragraph: 'von ϱ und nur [ϱ] willkürlichen Funktionen'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "the line ends 'von ϱ und nur' with nothing after it, and the next line begins 'willkürlichen'. The transcription had supplied the second ϱ. Taken out and marked for correction (next decision)"
+
+  - pdf_page: 250
+    where: "§ 4, first paragraph: second ϱ missing"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: 'von <m>\varrho</m> und nur'
+    corrected: 'von <m>\varrho</m> und nur <m>\varrho</m>'
+    prints: '"von $\varrho$ und nur willkürlichen Funktionen"'
+    means: '"von $\varrho$ und nur $\varrho$ willkürlichen Funktionen"'
+    reason: 'The phrase means "on $\varrho$ and only $\varrho$ arbitrary functions", as with "$\varrho$ und nur $\varrho$ linear unabhängige" in § 3.'
+    note: "The full-size photograph shows the line ending 'von ϱ und nur' (nur letterspaced) with nothing after it, and the line is visibly short of the right margin by about the width of a ϱ and a space; the next line begins 'willkürlichen'. 'und nur' needs its object, and the same construction on PDF 248 prints 'ϱ und nur ϱ linear unabhängige'. The slip looks certain, but it was left as printed because the correction adds a formula (markup), not only a changed character. A person decides whether the ϱ is supplied with a note."
+    card:
+      ask: "The page prints \"von $\\varrho$ und nur willkürlichen Funktionen\", with nothing after \"nur\" at the end of the line. Is a second $\\varrho$ missing, so that it should read \"von $\\varrho$ und nur $\\varrho$ willkürlichen Funktionen\"?"
+      place: "§ 4, first paragraph"
+      after: "von ϱ und nur"
+      box: [105, 447, 620, 50]
+      marks: [[690, 449, 28, 26]]
+      compare:
+        - pdf_page: 248
+          box: [108, 612, 615, 28]
+          marks: [[220, 612, 18, 22]]
+          shows: "the same phrase printed in full: \"$\\varrho$ und nur $\\varrho$ linear unabhängige\""
+          place: "§ 3, p. 244"
+      ours: "von $\\varrho$ und nur willkürlichen Funktionen (as printed, with a reader's note that a $\\varrho$ may be missing)"
+      choices:
+        - "A misprint: a $\\varrho$ dropped out. The text supplies it (\"und nur $\\varrho$ willkürlichen\") with a note saying what the page prints."
+        - "No misprint worth mending. The text stays as printed, with the reader's note."
+      suggest: A
+      why: "\"und nur\" needs a number after it, the line stops short of the margin by about one letter and a space, and § 3 prints the same phrase with the second $\\varrho$."
+
+    reading: 1
+    reader_note: The original prints "von $\varrho$ und nur willkürlichen Funktionen", perhaps a misprint for "von $\varrho$ und nur $\varrho$ willkürlichen Funktionen". The phrase means "on $\varrho$ and only $\varrho$ arbitrary functions", as with "$\varrho$ und nur $\varrho$ linear unabhängige" in § 3.
+    number: 1
+    printed_page: '246'
+    asked: https://github.com/Porism-library/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/issues/3
+  - pdf_page: 250
+    where: "§ 4, exponents p^ν, ν_1 … ν_ϱ (PDF 250–251)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule. On PDF 251, ν_1 … ν_ϱ and the italic v of 'u_i = v' were zoomed on the same page: the exponent has a hooked left stroke and a pointed foot, while v is round at the foot. ν is right. conventions.md now settles v/ν for Noether"
+
+  - pdf_page: 251
+    where: "§ 4, simultaneous system: 'u_i = v'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 12
+    source: page
+    printed: 'u_i = v \end'
+    corrected: 'u_i = v_i \end'
+    prints: '$u_i = v$'
+    means: '$u_i = v_i$'
+    reason: 'The condition is set for each function, like $x_i = y_i$ above it, and (17) has $u_i = v_i$.'
+    note: "confirmed at 300 dpi"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 252
+    where: "§ 4, after (18): 'die gesuchte x = y + g(y)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["y", "g"]
+    note: "the reviewer took over the transcriber's 'y + y(y)' as a misprint. At 300 dpi the first letter has the open lower loop of the g in 'x = y + g(y)' six lines above, unlike the y in the brackets, so the page prints g(y). Corrected, and the as-printed comment taken out. There is no slip here"
+
+  - pdf_page: 254
+    where: "footnote of p. 249 (continued), Klein's (30)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: '\frac{\partial g^{\mu\nu}\mathfrak{K}_{\mu\tau}}{\partial w^{\sigma}}'
+    corrected: '\frac{\partial g^{\mu\sigma}\mathfrak{K}_{\mu\tau}}{\partial w^{\sigma}}'
+    prints: '$\frac{\partial g^{\mu\nu}\mathfrak{K}_{\mu\tau}}{\partial w^{\sigma}}$'
+    means: '$\frac{\partial g^{\mu\sigma}\mathfrak{K}_{\mu\tau}}{\partial w^{\sigma}}$'
+    reason: 'Only $\tau$ may stay free in this identity, so the derivative index $\sigma$ must be summed against the numerator, as in $\operatorname{Div}(\sum g^{\mu\sigma}\mathfrak{K}_{\mu\tau} p^{\tau})$ derived from it.'
+    note: "the zoom shows μν clearly; the next formula has g^{μσ}"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 254
+    where: "footnote of p. 249 (continued), formula for Δw^σ"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph shows 'Δw^σ = 1/𝔎* · (Σ (2g^{μσ}𝔎_{μτ}p^τ − ∂𝔎*/∂g^{μν}_σ p^{μν});' with two opening brackets and one closing, as the entry has. Both possible repairs (drop the inner '(' or add a ')' after p^{μν}) give the same formula, Σ over the whole difference, which is what comparing δ𝔎* + Div(Σ 2g^{μσ}𝔎_{μτ}p^τ − …) = 0 with δ𝔎* + Div(𝔎*Δw) = 0 yields. The stray bracket changes neither the mathematics nor the sense, so it is no question and no certain slip: the text stays as printed. The READING 2 mark and its reader note were taken out."
+  - pdf_page: 254
+    where: "§ 5, footnote 1: 'bei Tansformationen'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: 'Tansformationen'
+    corrected: 'Transformationen'
+    prints: '"Tansformationen"'
+    means: '"Transformationen"'
+    note: "r dropped; visible on the page image"
+
+  - pdf_page: 254
+    where: "§ 5, second display, second line: ∂v/∂x"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 16
+    source: page
+    printed: '\delta f\Bigl(y, v, \frac{\partial v}{\partial x}'
+    corrected: '\delta f\Bigl(y, v, \frac{\partial v}{\partial y}'
+    prints: '$\delta f\Bigl(y, v, \frac{\partial v}{\partial x}, \cdots\Bigr)$'
+    means: '$\delta f\Bigl(y, v, \frac{\partial v}{\partial y}, \cdots\Bigr)$'
+    reason: 'In the new variables the argument is $\partial v/\partial y$, as in the formula for $\delta I$ just before and in $dy$ on the same line.'
+    note: "the zoom shows ∂x in the denominator, with a broken comma after it (a comment on the comma is kept)"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 255
+    where: "§ 5, end of page 251: '𝔗 = 𝔗_q𝔗_p𝔗_q^{-1}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 17
+    source: page
+    printed: '\mathfrak{T} = \mathfrak{T}_q'
+    corrected: '\mathfrak{T}_r = \mathfrak{T}_q'
+    prints: '$\mathfrak{T} = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}$'
+    means: '$\mathfrak{T}_r = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}$'
+    reason: 'The sentence goes on "wo also die Parameter ... $r$ sich aus $p$ und $q$ bestimmen", and the next page writes $\mathfrak{T}_r = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}$.'
+    note: "the zoom shows a bare 𝔗"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 257
+    where: "§ 5: 'was den infinitesimalen Transformation ... entspricht'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the transcription matches the page. The inflection slip has two possible corrections ('der … Transformation' or 'den … Transformationen'), so it is not a certain slip and is left without a note"
+
+  - pdf_page: 257
+    where: "§ 5, footnote 1, last formula: '(Σψ_i du_i)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 18
+    source: page
+    printed: '\sum \psi_i\, du_i'
+    corrected: '\sum \psi_i\, \delta u_i'
+    prints: '$\int\ldots\int(\sum \psi_i\, du_i)\, dx$'
+    means: '$\int\ldots\int(\sum \psi_i\, \delta u_i)\, dx$'
+    reason: 'The footnote compares this integral with the invariance of $\int(\sum \psi_i \delta u_i)\, dx$ named in its first line.'
+    note: "the zoom shows d (italic, like the d of dx, not upright as the old comment said). Comment removed"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 258
+    where: "§ 6: '𝔊 wird Untergruppe von 𝔊_∞ϱ'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    about: reading
+    source: page
+    printed: '\infty\varrho}</m>; <m>\mathfrak{G}'
+    corrected: '\infty\varrho}</m>; <m>\mathfrak{G}_{\sigma}'
+    prints: '$\mathfrak{G}$ wird Untergruppe'
+    means: '$\mathfrak{G}_{\sigma}$ wird Untergruppe'
+    reason: 'The finite group in question is $\mathfrak{G}_{\sigma}$, named in the same sentence and in the theorem that follows.'
+    note: "the zoom shows 𝔊 with no subscript Left as printed: a second reviewer is not certain of the correction (The scan prints 𝔊 with no subscript. 𝔊_σ (a subgroup of 𝔊_∞ϱ) fits the surrounding sentences and the theorem that follows. But a bare 𝔊 may mean on purpose the finite group that the converse produces from the divergence relations, which the text earlier compares with 𝔊_σ. It could be an omission or intended notation, so I am not certain). Rechecked at full size: the 𝔊 before 'wird' has no subscript and no trace of one, though the space after it is about twice an ordinary word space; the 𝔊_σ earlier in the same line has its σ clearly. Whether σ was dropped or a bare 𝔊 is meant depends on the argument, which a mathematician judges better."
+    card:
+      ask: "In \"so folgt die Invarianz gegenüber $\\mathfrak{G}_\\sigma$ aus der gegenüber $\\mathfrak{G}_{\\infty\\varrho}$; $\\mathfrak{G}$ wird Untergruppe von $\\mathfrak{G}_{\\infty\\varrho}$\", the page prints the last-but-one group as a bare $\\mathfrak{G}$. Is this a misprint for $\\mathfrak{G}_\\sigma$?"
+      place: "§ 6, paragraph before the theorem on improper divergence relations"
+      after: "aus der gegenüber"
+      box: [100, 944, 640, 34]
+      marks: [[524, 944, 36, 30]]
+      compare:
+        - pdf_page: 258
+          box: [100, 944, 640, 34]
+          marks: [[270, 944, 30, 30]]
+          shows: "$\\mathfrak{G}_\\sigma$ with its subscript, in the same line"
+          place: "same line"
+      ours: "$\\mathfrak{G}$ wird Untergruppe (as printed, with a reader's note that $\\mathfrak{G}_\\sigma$ may be meant)"
+      choices:
+        - "A misprint for $\\mathfrak{G}_\\sigma$. The text changes to \"$\\mathfrak{G}_\\sigma$ wird Untergruppe\" with a note saying what the page prints."
+        - "Not a misprint: the bare $\\mathfrak{G}$ is meant (for instance the finite group obtained from the divergence relations). The text stays as printed, and the reader's note is dropped."
+        - "Uncertain. The text stays as printed, with the reader's note."
+      suggest: A
+      why: "The sentence and the theorem right after it speak of $\\mathfrak{G}_\\sigma$ becoming a subgroup of an infinite group, and the wide space after the bare $\\mathfrak{G}$ would hold a dropped subscript."
+
+    reading: 3
+    reader_note: The original prints $\mathfrak{G}$ wird Untergruppe, perhaps a misprint for $\mathfrak{G}_{\sigma}$ wird Untergruppe. The finite group in question is $\mathfrak{G}_{\sigma}$, named in the same sentence and in the theorem that follows.
+    number: 2
+    printed_page: '254'
+    asked: https://github.com/Porism-library/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/issues/3
+  - pdf_page: 260
+    where: "§ 6, display before '(identisch in p(x), …)': ∂f/∂u_i''"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 20
+    source: page
+    printed: "\\frac{\\partial f}{\\partial u_i''}"
+    corrected: "\\frac{\\partial f}{\\partial u_i'}"
+    prints: "$\\frac{\\partial f}{\\partial u_i''}$"
+    means: "$\\frac{\\partial f}{\\partial u_i'}$"
+    reason: "With $f$ depending only on first derivatives and $\\bar{\\delta} u_i = p' - u_i' p$, the term in $p''$ comes only from $\\frac{\\partial f}{\\partial u_i'}\\bar{\\delta} u_i'$."
+    note: "the zoom shows the double prime clearly"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 260
+    where: "§ 6: 'die Ableitungeu wirklich enthalten'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 21
+    source: page
+    printed: 'Ableitungeu'
+    corrected: 'Ableitungen'
+    prints: '"Ableitungeu"'
+    means: '"Ableitungen"'
+    note: "a turned n"
+
+  - pdf_page: 260
+    where: "§ 6, the solution f: '(n_1' − u_2')'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 22
+    source: page
+    printed: "(n_1' - u_2')"
+    corrected: "(u_1' - u_2')"
+    prints: "$(n_1' - u_2')$"
+    means: "$(u_1' - u_2')$"
+    reason: "The unknowns are the two functions $u_1, u_2$, and the same factor $u_1' - u_2'$ stands in the second argument of $\\Phi$ and in the invariant integral above."
+    note: "a turned u; clear at 300 dpi"
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 260
+    where: "§ 6: 'ein charakterisches Merkmal'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 23
+    source: page
+    printed: 'charakterisches'
+    corrected: 'charakteristisches'
+    prints: '"charakterisches"'
+    means: '"charakteristisches"'
+    note: "syllable dropped; visible on the page image"
+
+summary: "Every finding was checked on the page images. Three were transcription faults: 'hjer' (PDF 243) and the missing second ϱ (PDF 250) had been silently mended and are now restored as printed and marked for correction, and 'y + y(y)' (PDF 252) was a misreading of the printed 'y + g(y)'. The faint superscript in (15) gets a comment, and the ν reading is confirmed. All the page's slips are marked with CORRECTED 1–23, except two left as printed because their correction is not unique: the missing mark after 'Sätze' and 'den infinitesimalen Transformation'. Proposed rules: letterspaced names, ϰ/φ, the low product dot and displays in footnotes were added to conventions.md, along with the settled v/ν rule. The 𝔗/𝔎 rule needed nothing new, since the existing Fraktur rule already covers it."
