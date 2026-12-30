@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: nachrichten-von-der-gesellschaft-der-wissenschaften-1918
+scan: {provider: internet-archive, provider_id: "akademie-der-wissenschaften-zu-goettingen-nachrichten-2_1918", sha256: 9fde570269d3b247e3cd574d3a53e5b2510b2bf37a1aad47a53fc2f1c2707d15}
