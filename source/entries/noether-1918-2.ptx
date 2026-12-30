@@ -1,8 +1,507 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="noether-1918-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 235 (PDF 239) -->
     <title>Invariante Variationsprobleme</title>
+    <!-- Byline as printed: "Von Emmy Noether in Göttingen." A chapter's author holds text only, so the place, "in Göttingen", is kept in this comment. -->
     <author>Emmy Noether</author>
-    <p>
-        Not yet transcribed (printed pages 235-257).
-    </p>
+
+    <introduction>
+        <p>
+            (F. Klein zum fünfzigjährigen Doktorjubiläum.)
+        </p>
+
+        <p>
+            Vorgelegt von F. Klein in der Sitzung vom 26. Juli 1918<!-- Original: footnote 1, page 235 --><fn>Die endgiltige Fassung des Manuskriptes wurde erst Ende September eingereicht.</fn>.
+        </p>
+
+        <p>
+            Es handelt sich um Variationsprobleme, die eine kontinuierliche Gruppe (im Lieschen Sinne) gestatten; die daraus sich ergebenden Folgerungen für die zugehörigen Differentialgleichungen finden ihren allgemeinsten Ausdruck in den in <xref ref="noether-1918-2-section-vorbemerkungen" text="custom">§ 1</xref> formulierten, in den folgenden Paragraphen bewiesenen Sätzen. Über diese aus Variationsproblemen entspringenden Differentialgleichungen lassen sich viel präzisere Aussagen machen als über beliebige, eine Gruppe gestattende Differentialgleichungen, die den Gegenstand der Lieschen Untersuchungen bilden. Das folgende beruht also auf einer Verbindung der Methoden der formalen Variationsrechnung mit denen der Lieschen Gruppentheorie. Für spezielle Gruppen und Variationsprobleme ist diese Verbindung der Methoden nicht neu; ich erwähne Hamel und Herglotz für spezielle endliche, Lorentz und seine Schüler (z. B. Fokker), Weyl und Klein für spezielle unendliche Gruppen<!-- Original: footnote 2, page 235 --><fn>Hamel: <pubtitle>Math. Ann.</pubtitle> Bd. 59 und <pubtitle>Zeitschrift f. Math. u. Phys.</pubtitle> Bd. 50. Herglotz: <pubtitle>Ann. d. Phys.</pubtitle> (4) Bd. 36, bes. § 9, S. 511. Fokker, <pubtitle>Verslag d. Amsterdamer Akad.</pubtitle>, 27./1. 1917. Für die weitere Litteratur vergl. <xref ref="klein-1918" text="custom">die zweite Note von Klein</xref>: <pubtitle>Göttinger Nachrichten</pubtitle> 19. Juli 1918. <!-- New paragraph of the same footnote in the original; a footnote holds no paragraphs. --> In einer eben erschienenen Arbeit von Kneser (<pubtitle>Math. Zeitschrift</pubtitle> Bd. 2) handelt es sich um Aufstellung von Invarianten nach ähnlicher Methode.</fn>. Insbesondere sind <xref ref="klein-1918" text="custom">die zweite Kleinsche Note</xref> und die vorliegenden Ausführungen gegenseitig durch einander beein-<!-- page 236 (PDF 240) -->flußt, wofür ich auf die Schlußbemerkungen der Kleinschen Note verweisen darf.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="noether-1918-2-section-vorbemerkungen">
+        <title>Vorbemerkungen und Formulierung der Sätze</title>
+
+        <p>
+            Alle im folgenden auftretenden Funktionen sollen als analytisch oder wenigstens als stetig und endlich oft stetig differentiierbar<fn xml:id="noether-1918-2-corrected-1">The original prints <q>differentieerbar</q>, an apparent typo.</fn>, und im betrachteten Bereich eindeutig angenommen werden.
+        </p>
+
+        <p>
+            Unter einer <q><term>Transformationsgruppe</term></q> versteht man bekanntlich ein System von Transformationen derart, daß zu jeder Transformation eine im System enthaltene Umkehrung existiert, und daß die Zusammensetzung irgend zweier Transformationen des Systems wieder dem System angehören. Die Gruppe heißt eine <term>endliche kontinuierliche</term> <m>\mathfrak{G}_{\varrho}</m>, wenn ihre Transformationen enthalten sind in einer allgemeinsten, die analytisch von <m>\varrho</m> <em>wesentlichen</em> Parametern <m>\varepsilon</m> abhängt (d. h. die <m>\varrho</m> Parameter sollen sich nicht als <m>\varrho</m> Funktionen von weniger Parametern darstellen lassen). Entsprechend versteht man unter einer <term>unendlichen kontinuierlichen</term> <m>\mathfrak{G}_{\infty\varrho}</m> eine Gruppe, deren allgemeinste Transformationen von <m>\varrho</m> wesentlichen willkürlichen Funktionen <m>p(x)</m> und ihren Ableitungen analytisch oder wenigstens stetig und endlich oft stetig differentiierbar abhängen. Als Zwischenglied zwischen beiden steht die von unendlich vielen Parametern, aber nicht von willkürlichen Funktionen abhängende Gruppe. Schließlich bezeichnet man als <term>gemischte Gruppe</term> eine solche, die sowohl von willkürlichen Funktionen, als von Parametern abhängt<!-- Original: footnote 1, page 236 --><fn>Lie definiert in den <articletitle>Grundlagen für die Theorie der unendlichen kontinuierlichen Transformationsgruppen</articletitle> (<pubtitle>Ber. d. K. Sächs. Ges. der Wissensch.</pubtitle> 1891) [zitiert <q>Grundlagen</q>] die unendliche kontinuierliche Gruppe als Transformationsgruppe, deren Transformationen durch die allgemeinsten Lösungen eines Systems partieller Differentialgleichungen gegeben sind, sobald diese Lösungen nicht nur von einer endlichen Anzahl von Parametern abhängen. Dadurch<!-- The D is printed broken. --> erhält man also einen der oben angegebenen, von der endlichen Gruppe verschiedenen Typen; während umgekehrt der Grenzfall von unendlich vielen Parametern nicht notwendig einem Differentialgleichungssystem zu genügen braucht.</fn>.
+        </p>
+
+        <p>
+            Es seien <m>x_1, \ldots, x_n</m> unabhängige Veränderliche, <m>u_1(x), \ldots, u_{\mu}(x)</m> von diesen abhängige Funktionen. Unterwirft man die <m>x</m> und <m>u</m> den Transformationen einer Gruppe, so müssen wegen der vorausgesetzten Umkehrbarkeit der Transformationen unter den transformierten Größen wieder genau <m>n</m> unabhängige <mdash/> <m>y_1, \ldots, y_n</m> <mdash/> enthalten sein; die übrigen davon abhängigen seien mit <m>v_1(y), \ldots, v_{\mu}(y)</m> bezeichnet. In den Transformationen können auch die Ableitungen <!-- page 237 (PDF 241) -->der <m>u</m> nach den <m>x</m>, also <m>\frac{\partial u}{\partial x}, \frac{\partial^2 u}{\partial x^2}, \cdots</m> auftreten<!-- Original: footnote 1, page 237 --><fn>Ich lasse <mdash/> soweit möglich auch bei Summationen <mdash/> die Indices weg; also etwa <m>\frac{\partial^2 u}{\partial x^2}</m> für <m>\frac{\partial^2 u_{\alpha}}{\partial x_{\beta}\partial x_{\gamma}}</m><!-- The first subscript of the denominator is faint: read as beta. --> u. s. w.</fn>. Eine Funktion heißt eine <term>Invariante</term> der Gruppe, wenn eine Relation besteht:
+            <md>
+                P\Bigl(x, u, \frac{\partial u}{\partial x}, \frac{\partial^2 u}{\partial x^2}, \ldots\Bigr) = P\Bigl(y, v, \frac{\partial v}{\partial y}, \frac{\partial^2 v}{\partial y^2}, \cdots\Bigr).
+            </md>
+            Insbesondere wird also ein Integral <m>I</m> eine Invariante der Gruppe wenn eine Relation besteht:
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="noether-1918-2-eq-1" number="yes">I \amp = \int\cdots\int f\Bigl(x, u, \frac{\partial u}{\partial x}, \frac{\partial^2 u}{\partial x^2}, \cdots\Bigr)\, dx</mrow>
+                <mrow>\amp = \int\cdots\int f\Bigl(y, v, \frac{\partial v}{\partial y}, \frac{\partial^2 v}{\partial y^2}, \cdots\Bigr)\, dy</mrow>
+            </md>
+            <!-- The footnote mark 2) stands after "dy" at the end of display (1); a footnote cannot stand inside a display, so it is attached here. --><!-- Original: footnote 2, page 237 --><fn>Ich schreibe abkürzend <m>dx</m>, <m>dy</m> für <m>dx_1 \ldots dx_n</m>, <m>dy_1 \ldots dy_n</m>.</fn>
+            integriert über ein <em>beliebiges</em> reelles <m>x</m>-Gebiet und das entsprechende <m>y</m>-Gebiet<!-- Original: footnote 3, page 237 --><fn>Alle in den Transformationen auftretenden Argumente <m>x</m>, <m>u</m>, <m>\varepsilon</m>, <m>p(x)</m> sollen als reell angenommen werden, während die Koeffizienten komplex sein dürfen. Da es sich aber in den Schlußresultaten um <em>Identitäten</em> in den <m>x</m>, <m>u</m>, Parametern und willkürlichen Funktionen handelt, gelten diese auch für komplexe Werte, sobald nur alle auftretenden Funktionen als analytisch angenommen werden. Ein großer Teil der Resultate läßt sich übrigens integralfrei begründen, sodaß hier die Beschränkung auf das Reelle auch bei der Begründung nicht notwendig ist. Dagegen scheinen die Betrachtungen am Schlusse von <xref ref="noether-1918-2-section-divergenzrelationen" text="custom">§ 2</xref> und Anfang von <xref ref="noether-1918-2-section-invarianz-bestandteile" text="custom">§ 5</xref> nicht integralfrei durchführbar zu sein.</fn>.
+        </p>
+
+        <p>
+            Anderseits bilde ich für ein beliebiges, nicht notwendig invariantes Integral <m>I</m> die erste Variation <m>\delta I</m> und forme sie nach den Regeln der Variationsrechnung durch partielle Integration um. Es kommt bekanntlich, sobald man <m>\delta u</m> mit allen auftretenden Ableitungen am Rande als verschwindend, sonst aber beliebig annimmt:
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="noether-1918-2-eq-2" number="yes">\delta I = \int\cdots\int \delta f\, dx = \int\cdots\int \Bigl(\sum \psi_i\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots\Bigr)\delta u_i\Bigr)\, dx,</mrow>
+            </md>
+            wo <m>\psi</m> die <term>Lagrangeschen Ausdrücke</term> bedeuten; d. h. die linken Seiten der Lagrangeschen Gleichungen des zugehörigen Variationsproblems <m>\delta I = 0</m>. Dieser Integralrelation entspricht eine integralfreie <em>Identität</em> in <m>\delta u</m> und seinen Ableitungen, die dadurch entsteht, daß man die Randglieder mit anschreibt. Wie <!-- page 238 (PDF 242) -->die partielle Integration zeigt, sind diese Randglieder Integrale über <term>Divergenzen</term>, d. h. über Ausdrücke
+            <md>
+                \operatorname{Div} A = \frac{\partial A_1}{\partial x_1} + \cdots + \frac{\partial A_n}{\partial x_n},
+            </md>
+            wobei <m>A</m> linear in <m>\delta u</m> und seinen Ableitungen ist. Somit kommt:
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="noether-1918-2-eq-3" number="yes">\sum \psi_i \delta u_i = \delta f + \operatorname{Div} A.</mrow>
+            </md>
+            Enthält <m>f</m> insbesondere nur <em>erste</em> Ableitungen der <m>u</m>, so ist im Fall des einfachen Integrals die Identität <xref ref="noether-1918-2-eq-3" text="custom">(3)</xref> identisch mit der von Heun sogenannten <q><term>Lagrangeschen Zentralgleichung</term></q>:
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="noether-1918-2-eq-4" number="yes">\sum \psi_i \delta u_i = \delta f - \frac{d}{dx}\Bigl(\sum \frac{\partial f}{\partial u_i'}\, \delta u_i\Bigr), \qquad \Bigl(u_i' = \frac{du_i}{dx}\Bigr),</mrow>
+            </md>
+            während für das <m>n</m>-fache Integral <xref ref="noether-1918-2-eq-3" text="custom">(3)</xref> übergeht in:
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="noether-1918-2-eq-5" number="yes">\sum \psi_i \delta u_i = \delta f - \frac{\partial}{\partial x_1}\Biggl(\sum \frac{\partial f}{\partial \frac{\partial u_i}{\partial x_1}}\, \delta u_i\Biggr) - \cdots - \frac{\partial}{\partial x_n}\Biggl(\sum \frac{\partial f}{\partial \frac{\partial u_i}{\partial x_n}}\, \delta u_i\Biggr).</mrow>
+            </md>
+            Für das einfache Integral und <m>\varkappa</m> Ableitungen der <m>u</m> ist <xref ref="noether-1918-2-eq-3" text="custom">(3)</xref> gegeben durch:
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="noether-1918-2-eq-6" number="yes">\sum \psi_i \delta u_i = \delta f -</mrow>
+                <mrow>- \frac{d}{dx}\Bigl\{\sum\Bigl(\binom{1}{1}\frac{\partial f}{\partial u_i^{(1)}}\, \delta u_i + \binom{2}{1}\frac{\partial f}{\partial u_i^{(2)}}\, \delta u_i^{(1)} + \cdots + \binom{\varkappa}{1}\frac{\partial f}{\partial u_i^{(\varkappa)}}\, \delta u_i^{(\varkappa-1)}\Bigr)\Bigr\} +</mrow>
+                <mrow>+ \frac{d^2}{dx^2}\Bigl\{\sum\Bigl(\binom{2}{2}\frac{\partial f}{\partial u_i^{(2)}}\, \delta u_i + \binom{3}{2}\frac{\partial f}{\partial u_i^{(3)}}\, \delta u_i^{(1)} + \cdots + \binom{\varkappa}{2}\frac{\partial f}{\partial u_i^{(\varkappa)}}\, \delta u_i^{(\varkappa-2)}\Bigr)\Bigr\} + \cdots</mrow>
+                <mrow>\vdots \qquad\qquad\qquad \vdots \qquad\qquad\qquad \vdots</mrow>
+                <mrow>+ (-1)^{\varkappa}\frac{d^{\varkappa}}{dx^{\varkappa}}\Bigl\{\sum \binom{\varkappa}{\varkappa}\frac{\partial f}{\partial u_i^{(\varkappa)}}\, \delta u_i\Bigr\}</mrow>
+            </md>
+            und eine entsprechende Identität gilt beim <m>n</m>-fachen Integral; <m>A</m> enthält insbesondere <m>\delta u</m> bis zur <m>(\varkappa - 1)</m>ten Ableitung. Daß durch <xref ref="noether-1918-2-eq-4" text="custom">(4)</xref>, <xref ref="noether-1918-2-eq-5" text="custom">(5)</xref>, <xref ref="noether-1918-2-eq-6" text="custom">(6)</xref> tatsächlich die Lagrangeschen Ausdrücke <m>\psi_i</m> definiert sind, folgt daraus, daß durch die Kombinationen der rechten Seiten alle höheren Ableitungen der <m>\delta u</m> eliminiert sind, während andererseits die Relation <xref ref="noether-1918-2-eq-2" text="custom">(2)</xref> erfüllt ist, zu der die partielle Integration <em>eindeutig</em> führt.
+        </p>
+
+        <p>
+            Es handelt sich nun im folgenden um die beiden Sätze:
+        </p>
+
+        <!-- Original: I. (set in spaced type, with no heading word) -->
+        <theorem xml:id="noether-1918-2-theorem-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Ist das Integral <m>I</m> invariant gegenüber einer <m>\mathfrak{G}_{\varrho}</m>, so werden <m>\varrho</m> linear-unabhängige Verbindungen der Lagrangeschen Ausdrücke zu Divergenzen <mdash/> um-<!-- page 239 (PDF 243) -->gekehrt folgt daraus die Invarianz von <m>I</m> gegenüber einer <m>\mathfrak{G}_{\varrho}</m>. Der Satz gilt auch noch im Grenzfall von unendlich vielen Parametern.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: II. (set in spaced type, with no heading word) -->
+        <theorem xml:id="noether-1918-2-theorem-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Ist das Integral <m>I</m> invariant gegenüber einer <m>\mathfrak{G}_{\infty\varrho}</m>, in der die willkürlichen Funktionen bis zur <m>\sigma</m>ten Ableitung auftreten, so bestehen <m>\varrho</m> identische Relationen zwischen den Lagrangeschen Ausdrücken und ihren Ableitungen bis zur <m>\sigma</m>ten Ordnung; auch hier<fn xml:id="noether-1918-2-corrected-2">The original prints <q>hjer</q>, an apparent typo.</fn> gilt die Umkehrung<!-- Original: footnote 1, page 239 --><fn>Für gewisse triviale Ausnahmefälle vergl. <xref ref="noether-1918-2-fn-trivial" text="custom">§ 2, 2. Anmerkung</xref>.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Für die gemischten Gruppen gelten die Aussagen beider Sätze<!-- As printed: no punctuation after "Sätze" (end of the line). --> es treten also sowohl Abhängigkeiten wie davon unabhängige Divergenzrelationen auf.
+        </p>
+
+        <p>
+            Geht man von diesen Identitäten zu dem zugehörigen <em>Variationsproblem</em> über, setzt also <m>\psi = 0</m><!-- Original: footnote 2, page 239 --><fn>Etwas allgemeiner kann man auch <m>\psi_i = T_i</m> setzen, vergl. <xref ref="noether-1918-2-fn-feldgleichungen" text="custom">§ 3, erste Anmerkung</xref>.</fn>, so sagt <xref ref="noether-1918-2-theorem-I" text="custom">Satz I</xref> im eindimensionalen Fall <mdash/> wo die Divergenz in ein totales Differential übergeht <mdash/> die Existenz von <m>\varrho</m> ersten Integralen aus, zwischen denen allerdings nichtlineare Abhängigkeiten bestehen können<!-- Original: footnote 3, page 239 --><fn>Vergl. den Schluß von <xref ref="noether-1918-2-section-umkehrung-endlich" text="custom">§ 3</xref>.</fn>; im mehrdimensionalen Fall erhält man die neuerdings oft als <q><term>Erhaltungssätze</term></q> bezeichneten Divergenzgleichungen; <xref ref="noether-1918-2-theorem-II" text="custom">Satz II</xref> sagt aus, daß <m>\varrho</m> der Lagrangeschen Gleichungen eine Folge der übrigen sind.
+        </p>
+
+        <p>
+            Das einfachste Beispiel zu <xref ref="noether-1918-2-theorem-II" text="custom">Satz II</xref> <mdash/> ohne Umkehrung <mdash/> bildet die Weierstraßsche Parameterdarstellung; hier ist das Integral bei Homogenität erster Ordnung bekanntlich invariant, wenn man die unabhängige Variable <m>x</m> durch eine willkürliche Funktion von <m>x</m> ersetzt, die <m>u</m> ungeändert läßt (<m>y = p(x)</m>; <m>v_i(y) = u_i(x)</m>). Es tritt also <em>eine</em> willkürliche Funktion, aber ohne Ableitungen auf; und dem entspricht die bekannte lineare Relation zwischen den Lagrangeschen Ausdrücken selbst: <m>\sum \psi_i \frac{du_i}{dx} = 0</m>. Ein weiteres Beispiel bietet die <q>allgemeine Relativitätstheorie</q> der Physiker; es handelt sich hier um die Gruppe <em>aller</em> Transformationen der <m>x</m>: <m>y_i = p_i(x)</m>, während die <m>u</m> (als <m>g_{\mu\nu}</m> und <m>q</m> bezeichnet) den dadurch für die Koeffizienten einer quadratischen und linearen Differentialform induzierten Transformationen unterworfen werden, Transformationen, die die ersten Ableitungen der willkürlichen Funktionen <m>p(x)</m> enthalten. Dem entsprechen die bekannten <m>n</m> Abhängigkeiten zwischen den Lagrangeschen Ausdrücken und ihren ersten Ableitungen<!-- Original: footnote 4, page 239 --><fn>Vergl. etwa die Kleinsche Darstellung.</fn>.
+        </p>
+
+        <p>
+            <!-- page 240 (PDF 244) -->
+            Spezialisiert man insbesondere die Gruppe dadurch, daß man keine Ableitungen der <m>u(x)</m> in den Transformationen zuläßt, und außerdem die transformierten unabhängigen Größen nur von den <m>x</m>, nicht von den <m>u</m> abhängen läßt, so folgt (wie in <xref ref="noether-1918-2-section-invarianz-bestandteile" text="custom">§ 5</xref> gezeigt wird) aus der Invarianz von <m>I</m> die relative Invarianz von <m>\sum \psi_i \delta u_i</m><!-- Original: footnote 1, page 240 --><fn>D. h. <m>\sum \psi_i \delta u_i</m> nimmt bei Transformation einen Faktor an.</fn> und ebenso der in <xref ref="noether-1918-2-theorem-I" text="custom">Satz I</xref> auftretenden Divergenzen, sobald die Parameter geeigneten Transformationen unterworfen werden. Daraus folgt noch, daß auch die oben erwähnten ersten Integrale die Gruppe gestatten. Für <xref ref="noether-1918-2-theorem-II" text="custom">Satz II</xref> ergibt sich ebenso die relative Invarianz der mittelst der willkürlichen Funktionen zusammengefaßten linken Seiten der Abhängigkeiten; und als Folge davon noch eine Funktion, deren Divergenz identisch verschwindet und die Gruppe gestattet <mdash/> die in der Relativitätstheorie der Physiker den Zusammenhang zwischen Abhängigkeiten und Energiesatz vermittelt<!-- Original: footnote 2, page 240 --><fn>Vergl. <xref ref="klein-1918" text="custom">die zweite Kleinsche Note</xref>.</fn>. <xref ref="noether-1918-2-theorem-II" text="custom">Satz II</xref> gibt schließlich noch in gruppentheoretischer Fassung den Beweis einer hiermit zusammenhängenden Hilbertschen Behauptung über<!-- The e of "über" is broken in the print. --> das Versagen eigentlicher Energiesätze bei <q>allgemeiner Relativität</q>. Mit diesen Zusatz-Bemerkungen enthält <xref ref="noether-1918-2-theorem-I" text="custom">Satz I</xref> alle in Mechanik u. s. w. bekannten Sätze über erste Integrale, während <xref ref="noether-1918-2-theorem-II" text="custom">Satz II</xref> als größtmögliche gruppentheoretische Verallgemeinerung der <q>allgemeinen Relativitätstheorie</q> bezeichnet werden kann.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="noether-1918-2-section-divergenzrelationen">
+        <title>Divergenzrelationen und Abhängigkeiten</title>
+
+        <p>
+            Es sei <m>\mathfrak{G}</m> eine <mdash/> endliche oder unendliche <mdash/> kontinuierliche Gruppe; dann läßt sich immer erreichen, daß der identischen Transformation die Werte Null der Parameter <m>\varepsilon</m>, bezw. der willkürlichen Funktionen <m>p(x)</m> entsprechen<!-- Original: footnote 3, page 240 --><fn>Vergl. etwa Lie: <q>Grundlagen</q>, S. 331. Handelt es sich um willkürliche Funktionen, so sind die speziellen Werte <m>a^{\sigma}</m> der Parameter durch feste Funktionen <m>p^{\sigma}, \frac{\partial p^{\sigma}}{\partial x}, \cdots</m> zu ersetzen; und entsprechend die Werte <m>a^{\sigma} + \varepsilon</m> durch <m>p^{\sigma} + p(x)</m>, <m>\frac{\partial p^{\sigma}}{\partial x} + \frac{\partial p}{\partial x}</m> u. s. w.</fn>. Die allgemeinste Transformation wird also von der Form:
+            <md>
+                <mrow>y_i \amp = A_i\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots\Bigr) = x_i + \Delta x_i + \cdots</mrow>
+                <mrow>v_i(y) \amp = B_i\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots\Bigr) = u_i + \Delta u_i + \cdots</mrow>
+            </md>
+            <!-- page 241 (PDF 245) -->
+            wo <m>\Delta x_i</m>, <m>\Delta u_i</m> die Glieder niedrigster Dimension in <m>\varepsilon</m>, bezw. <m>p(x)</m> und seinen Ableitungen, bedeuten; und zwar sollen sie <em>linear</em> darin angenommen werden. Wie sich später zeigen wird, ist das keine Einschränkung der Allgemeinheit.
+        </p>
+
+        <p>
+            Sei nun das Integral <m>I</m> eine Invariante gegenüber <m>\mathfrak{G}</m>, also die Relation <xref ref="noether-1918-2-eq-1" text="custom">(1)</xref> erfüllt. Insbesondere ist dann <m>I</m> auch invariant gegenüber der in <m>\mathfrak{G}</m> enthaltenen infinitesimalen Transformation:
+            <md>
+                y_i = x_i + \Delta x_i; \qquad v_i(y) = u_i + \Delta u_i;
+            </md>
+            und dafür geht die Relation <xref ref="noether-1918-2-eq-1" text="custom">(1)</xref> über in:
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="noether-1918-2-eq-7" number="yes">0 = \Delta I \amp = \int\cdots\int f\Bigl(y, v(y), \frac{\partial v}{\partial y}, \cdots\Bigr)\, dy</mrow>
+                <mrow>\amp - \int\cdots\int f\Bigl(x, u(x), \frac{\partial u}{\partial x}, \cdots\Bigr)\, dx,</mrow>
+            </md>
+            wo das erste Integral über das dem <m>x</m>-Gebiet entsprechende <m>x + \Delta x</m>-Gebiet zu erstrecken ist. Diese Integration läßt sich aber auch in eine Integration über das <m>x</m>-Gebiet verwandeln vermöge der für infinitesimale <m>\Delta x</m> geltenden Umformung
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="noether-1918-2-eq-8" number="yes">\amp \int\cdots\int f\Bigl(y, v(y), \frac{\partial v}{\partial y}, \cdots\Bigr)\, dy</mrow>
+                <mrow>\amp = \int\cdots\int f\Bigl(x, v(x), \frac{\partial v}{\partial x}, \cdots\Bigr)\, dx + \int\cdots\int \operatorname{Div}(f \cdot \Delta x) \cdot dx.</mrow>
+            </md>
+            Führt man somit an Stelle der infinitesimalen Transformation <m>\Delta u</m> die Variation ein:
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="noether-1918-2-eq-9" number="yes">\bar{\delta} u_i = v_i(x) - u_i(x) = \Delta u_i - \sum \frac{\partial u_i}{\partial x_{\lambda}}\Delta x_{\lambda},</mrow>
+            </md>
+            so geht <xref ref="noether-1918-2-eq-7" text="custom">(7)</xref> und <xref ref="noether-1918-2-eq-8" text="custom">(8)</xref> über in:
+            <md>
+                <!-- Original: (10) -->
+                <!-- The page prints "f . Δx" with a low dot here and in (11), (12); written \cdot throughout. -->
+                <mrow xml:id="noether-1918-2-eq-10" number="yes">0 = \int\cdots\int \{\bar{\delta} f + \operatorname{Div}(f \cdot \Delta x)\}\, dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Die rechte Seite ist die bekannte Formel für gleichzeitige Variation der abhängigen und unabhängigen Variabeln. Da die Beziehung <xref ref="noether-1918-2-eq-10" text="custom">(10)</xref> bei Integration über jedes <em>beliebige</em> Gebiet erfüllt ist, so muß der Integrand identisch verschwinden; die Lieschen Differentialgleichungen für die Invarianz von <m>I</m> gehen also über in die Relation:
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="noether-1918-2-eq-11" number="yes">\bar{\delta} f + \operatorname{Div}(f \cdot \Delta x) = 0.</mrow>
+            </md>
+            Drückt man hierin nach <xref ref="noether-1918-2-eq-3" text="custom">(3)</xref> <m>\bar{\delta} f</m> durch die Lagrangeschen Ausdrücke aus, so kommt:
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="noether-1918-2-eq-12" number="yes">\sum \psi_i \bar{\delta} u_i = \operatorname{Div} B \qquad (B = A - f \cdot \Delta x),</mrow>
+            </md>
+            <!-- page 242 (PDF 246) -->
+            und diese Relation stellt also für jedes <em>invariante</em> Integral <m>I</m> eine Identität in allen auftretenden Argumenten dar; es ist die gesuchte Form der Lieschen Differentialgleichungen für <m>I</m><!-- Original: footnote 1, page 242 --><fn xml:id="noether-1918-2-fn-trivial"><xref ref="noether-1918-2-eq-12" text="custom">(12)</xref> geht über in <m>0 = 0</m> für den trivialen Fall <mdash/> der nur auftreten kann, wenn <m>\Delta x</m>, <m>\Delta u</m> auch von Ableitungen der <m>u</m> abhängen <mdash/> wenn <m>\operatorname{Div}(f \cdot \Delta x) = 0</m>, <m>\bar{\delta} u = 0</m>; diese infinitesimalen Transformationen sind also stets von den Gruppen abzuspalten; und nur die Anzahl der übrigen Parameter oder willkürlichen Funktionen bei den Formulierungen der Sätze zu zählen. Ob die übrigen infinitesimalen Transformationen noch stets eine Gruppe bilden, muß dahingestellt bleiben.</fn>.
+        </p>
+
+        <p>
+            Sei nun vorerst <m>\mathfrak{G}</m> <em>als endliche kontinuierliche Gruppe <m>\mathfrak{G}_{\varrho}</m> angenommen</em>; da nach Annahme <m>\Delta u</m> und <m>\Delta x</m> linear in den Parametern <m>\varepsilon_1, \ldots, \varepsilon_{\varrho}</m>, so gilt nach <xref ref="noether-1918-2-eq-9" text="custom">(9)</xref> das gleiche für <m>\bar{\delta} u</m> und seine Ableitungen; somit sind <m>A</m> und <m>B</m> linear in den <m>\varepsilon</m>. Setze ich daher
+            <md>
+                B = B^{(1)}\varepsilon_1 + \cdots + B^{(\varrho)}\varepsilon_{\varrho}; \qquad \bar{\delta} u = \bar{\delta} u^{(1)}\varepsilon_1 + \cdots + \bar{\delta} u^{(\varrho)}\varepsilon_{\varrho},
+            </md>
+            wo also <m>\bar{\delta} u^{(1)}, \ldots</m> Funktionen von <m>x, u, \frac{\partial u}{\partial x}, \cdots</m>, so folgen aus <xref ref="noether-1918-2-eq-12" text="custom">(12)</xref> die gesuchten Divergenzrelationen:
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="noether-1918-2-eq-13" number="yes">\sum \psi_i \bar{\delta} u_i^{(1)} = \operatorname{Div} B^{(1)}; \ldots \qquad \sum \psi_i \bar{\delta} u_i^{(\varrho)} = \operatorname{Div} B^{(\varrho)}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Es werden also <m>\varrho</m> linear-unabhängige Verbindungen der Lagrangeschen Ausdrücke zu Divergenzen</em>; die lineare Unabhängigkeit folgt daraus, daß nach <xref ref="noether-1918-2-eq-9" text="custom">(9)</xref> aus <m>\bar{\delta} u = 0</m>, <m>\Delta x = 0</m> auch <m>\Delta u = 0</m>, <m>\Delta x = 0</m> folgen würde, also eine Abhängigkeit zwischen den infinitesimalen Transformationen. Eine solche ist aber nach Voraussetzung für keinen Parameterwert erfüllt; da sonst die aus den infinitesimalen Transformationen durch Integration wieder entstehende <m>\mathfrak{G}_{\varrho}</m> von weniger als <m>\varrho</m> wesentlichen Parametern abhinge. Die weitere Möglichkeit <m>\bar{\delta} u = 0</m>, <m>\operatorname{Div}(f\Delta x) = 0</m> war aber ausgeschlossen. Diese Schlüsse gelten auch noch im Grenzfall von unendlich vielen Parametern.
+        </p>
+
+        <p>
+            Sei nun <m>\mathfrak{G}</m> <em>eine unendliche kontinuierliche Gruppe</em> <m>\mathfrak{G}_{\infty\varrho}</m>; dann werden wieder <m>\bar{\delta} u</m> und seine Ableitungen, also auch <m>B</m>, linear in den willkürlichen Funktionen <m>p(x)</m> und ihren Ableitungen<!-- Original: footnote 2, page 242 --><fn>Daß es keine Einschränkung bedeutet, die <m>p</m> von den <m>u, \frac{\partial u}{\partial x}, \cdots</m> frei anzunehmen, zeigt die Umkehrung.</fn>; sei durch Einsetzen der Werte von <m>\bar{\delta} u</m>, noch unabhängig von <xref ref="noether-1918-2-eq-12" text="custom">(12)</xref>:
+            <md>
+                <mrow>\sum \psi_i \bar{\delta} u_i =</mrow>
+                <mrow>\sum_{\lambda, i} \psi_i\Bigl\{a_i^{(\lambda)}(x, u, \ldots)\, p^{(\lambda)}(x) + b_i^{(\lambda)}(x, u, \ldots)\frac{\partial p^{(\lambda)}}{\partial x} + \cdots + c_i^{(\lambda)}(x, u, \ldots)\frac{\partial^{\sigma} p^{(\lambda)}}{\partial x^{\sigma}}\Bigr\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- page 243 (PDF 247) -->
+            Nun lassen sich, analog der Formel der partiellen Integration nach der Identität:
+            <md>
+                \varphi(x, u, \ldots)\frac{\partial^{\tau} p(x)}{\partial x^{\tau}} = (-1)^{\tau} \cdot \frac{\partial^{\tau} \varphi}{\partial x^{\tau}} \cdot p(x) \text{ mod Divergenzen}
+            </md>
+            die Ableitungen von <m>p</m> ersetzen durch <m>p</m> selbst und durch Divergenzen, die linear in <m>p</m> und seinen Ableitungen werden; somit kommt<fn xml:id="noether-1918-2-corrected-3">The original prints <m>\sum \psi_i \delta u_i</m>, an apparent misprint. (14) rewrites the expansion of <m>\sum \psi_i \bar{\delta} u_i</m> given just before it, and § 4 cites it as the transformation that leads to <m>\sum \psi_i \bar{\delta} u_i = \operatorname{Div}\Gamma</m>.</fn><fn xml:id="noether-1918-2-corrected-4">The original prints <m>(-1^{\sigma})</m>, an apparent misprint. The identity for partial integration gives the factor <m>(-1)^{\tau}</m>, and the same term in <xref ref="noether-1918-2-eq-15"/> and <xref ref="noether-1918-2-eq-16"/> has <m>(-1)^{\sigma}</m>.</fn>:
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="noether-1918-2-eq-14" number="yes">\sum \psi_i \bar{\delta} u_i =</mrow>
+                <mrow>\sum_{\lambda}\Bigl\{(a_i^{(\lambda)}\psi_i) - \frac{\partial}{\partial x}(b_i^{(\lambda)}\psi_i) + \cdots + (-1)^{\sigma}\frac{\partial^{\sigma}}{\partial x^{\sigma}}(c_i^{(\lambda)}\psi_i)\Bigr\}p^{(\lambda)} + \operatorname{Div}\Gamma</mrow>
+            </md>
+            und in Verbindung mit <xref ref="noether-1918-2-eq-12" text="custom">(12)</xref>:
+            <md>
+                <!-- Original: (15) -->
+                <!-- The superscript of c_i in (15) is printed faint and broken; read as (λ), as in (14) and (16). -->
+                <mrow xml:id="noether-1918-2-eq-15" number="yes">\sum \Bigl\{(a_i^{(\lambda)}\psi_i) - \frac{\partial}{\partial x}(b_i^{(\lambda)}\psi_i) + \cdots + (-1)^{\sigma}\frac{\partial^{\sigma}}{\partial x^{\sigma}}(c_i^{(\lambda)}\psi_i)\Bigr\}p^{(\lambda)} = \operatorname{Div}(B - \Gamma).</mrow>
+            </md>
+            Ich bilde nun das <m>n</m>-fache Integral über <xref ref="noether-1918-2-eq-15" text="custom">(15)</xref>, erstreckt über irgend ein Gebiet; und wähle die <m>p(x)</m> so, daß sie mit allen in <m>(B - \Gamma)</m> auftretenden Ableitungen am Rande verschwinden. Da das Integral über eine Divergenz sich auf ein Randintegral reduziert, verschwindet also auch das Integral über die linke Seite von <xref ref="noether-1918-2-eq-15" text="custom">(15)</xref> für willkürliche, nur am Rande mit genügend vielen Ableitungen verschwindende <m>p(x)</m>; und daraus folgt nach bekannten Schlüssen das Verschwinden des Integranden für jedes <m>p(x)</m>, also die <m>\varrho</m> Relationen:
+            <md>
+                <!-- Original: (16) -->
+                <!-- The superscript of c_i in (16) is broken in the print; read as (λ), as in (14) and (15). -->
+                <mrow xml:id="noether-1918-2-eq-16" number="yes">\sum \Bigl\{(a_i^{(\lambda)}\psi_i) - \frac{\partial}{\partial x}(b_i^{(\lambda)}\psi_i) + \cdots + (-1)^{\sigma}\frac{\partial^{\sigma}}{\partial x^{\sigma}}(c_i^{(\lambda)}\psi_i)\Bigr\} = 0 \quad (\lambda = 1, 2 \ldots \varrho)</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Das sind die gesuchten Abhängigkeiten zwischen den Lagrangeschen Ausdrücken und ihren Ableitungen bei Invarianz von <m>I</m> gegenüber <m>\mathfrak{G}_{\infty\varrho}</m></em>; die lineare Unabhängigkeit zeigt sich wie oben, da die Umkehrung auf <xref ref="noether-1918-2-eq-12" text="custom">(12)</xref> zurückführt; und da man wieder von den infinitesimalen Transformationen auf die endlichen zurückschließen kann, wie in <xref ref="noether-1918-2-section-umkehrung-unendlich" text="custom">§ 4</xref> näher ausgeführt wird. Danach treten also bei einer <m>\mathfrak{G}_{\infty\varrho}</m> schon in den infinitesimalen Transformationen immer <m>\varrho</m> willkürliche Transformationen auf. Aus <xref ref="noether-1918-2-eq-15" text="custom">(15)</xref> und <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> folgt noch <m>\operatorname{Div}(B - \Gamma) = 0</m>.
+        </p>
+
+        <p>
+            Setzt man entsprechend einer <q>gemischten Gruppe</q> <m>\Delta x</m> und <m>\Delta u</m> linear in den <m>\varepsilon</m> und den <m>p(x)</m> an, so sieht man, indem man einmal die <m>p(x)</m>, einmal die <m>\varepsilon</m> Null setzt, daß sowohl Divergenzrelationen <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref>, wie Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> bestehen.
+        </p>
+    </section>
+
+    <!-- page 244 (PDF 248) -->
+    <!-- Original: § 3 -->
+    <section xml:id="noether-1918-2-section-umkehrung-endlich">
+        <title>Umkehrung im Fall der endlichen Gruppe</title>
+
+        <p>
+            Um die Umkehrung zu zeigen, sind zuerst im wesentlichen die vorhergehenden Überlegungen in umgekehrter Reihenfolge zu durchlaufen. Aus dem Bestehen von <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> folgt durch Multiplikation mit den <m>\varepsilon</m> und Addition das Bestehen von <xref ref="noether-1918-2-eq-12" text="custom">(12)</xref>; und vermöge der Identität <xref ref="noether-1918-2-eq-3" text="custom">(3)</xref> daraus eine Beziehung: <m>\bar{\delta} f + \operatorname{Div}(A - B) = 0</m>. Setzt man also: <m>\Delta x = \frac{1}{f} \cdot (A - B)</m>, so ist man dadurch zu <xref ref="noether-1918-2-eq-11" text="custom">(11)</xref> gelangt; daraus folgt durch Integration schließlich <xref ref="noether-1918-2-eq-7" text="custom">(7)</xref>: <m>\Delta I = 0</m>, also die Invarianz von <m>I</m> gegenüber der durch <m>\Delta x</m>, <m>\Delta u</m> bestimmten infinitesimalen Transformation, wobei die <m>\Delta u</m> sich vermöge <xref ref="noether-1918-2-eq-9" text="custom">(9)</xref> aus <m>\Delta x</m> und <m>\bar{\delta} u</m> bestimmen, und <m>\Delta x</m> und <m>\Delta u</m> <em>linear</em> in den Parametern werden. <m>\Delta I = 0</m> zieht aber in bekannter Weise die Invarianz von <m>I</m> gegenüber den endlichen Transformationen nach sich, die durch Integration des simultanen Systems entstehen<fn xml:id="noether-1918-2-corrected-5">The original prints <m>\frac{dx}{dt}</m>, an apparent misprint. The right side is <m>\Delta x_i</m>, and the same system on page 247 has <m>\frac{dx_i}{dt} = \Delta x_i</m>.</fn><fn xml:id="noether-1918-2-corrected-6">The original prints <m>x_i = y</m>, an apparent misprint. The condition is set for each coordinate, like <m>u_i = v_i</m> below it, and the same system on page 247 has <m>x_i = y_i</m>.</fn>:
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="noether-1918-2-eq-17" number="yes">\frac{dx_i}{dt} = \Delta x_i; \qquad \frac{du_i}{dt} = \Delta u_i; \qquad \left(\begin{matrix} x_i = y_i \\ u_i = v_i \end{matrix} \ \text{für } t = 0\right).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Diese endlichen Transformationen enthalten <m>\varrho</m> Parameter <m>a_1 \ldots a_{\varrho}</m><fn xml:id="noether-1918-2-corrected-7">The original prints <m>a_1 \ldots a_{\partial}</m>, an apparent misprint. The sentence counts <m>\varrho</m> parameters, namely <m>t\varepsilon_1, \ldots, t\varepsilon_{\varrho}</m>.</fn><!-- The punctuation after the formula, at the edge of the page, reads as a semicolon. -->; nämlich die Verbindungen <m>t\varepsilon_1, \ldots, t\varepsilon_{\varrho}</m>. Aus der Annahme, daß es <m>\varrho</m> und nur <m>\varrho</m> linear unabhängige Divergenzrelationen <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> geben soll, folgt ferner, daß die endlichen Transformationen, sobald sie die Ableitungen <m>\frac{\partial u}{\partial x}</m> nicht enthalten, stets eine Gruppe bilden. Im entgegengesetzten Fall wäre nämlich mindestens eine durch den Lieschen Klammerprozeß entstehende infinitesimale Transformation keine lineare Verbindung der <m>\varrho</m> übrigen; und da <m>I</m> auch diese Transformation gestattet, würde es mehr als <m>\varrho</m> linear-unabhängige Divergenzrelationen geben; oder diese infinitesimale Transformation wäre von der speziellen Form, daß <m>\bar{\delta} u = 0</m>, <m>\operatorname{Div}(f \cdot \Delta x) = 0</m>, dann aber wäre <m>\Delta x</m> oder <m>\Delta u</m> gegen Voraussetzung von Ableitungen abhängig. Ob dieser Fall eintreten kann, wenn Ableitungen in <m>\Delta x</m> oder <m>\Delta u</m> auftreten, muß dahingestellt bleiben; es sind dann dem oben bestimmten <m>\Delta x</m> noch alle Funktionen <m>\Delta x</m> hinzuzufügen, für welche <m>\operatorname{Div}(f \cdot \Delta x) = 0</m>, um wieder Gruppeneigenschaft zu erhalten; die dadurch hinzutretenden Parameter sollen aber nach Verabredung nicht mitgezählt werden. <em>Damit ist die Umkehrung bewiesen.</em>
+        </p>
+
+        <p>
+            Aus dieser Umkehrung folgt noch, daß tatsächlich <m>\Delta x</m> und <m>\Delta u</m> linear in den Parametern angenommen werden dürfen. Wären nämlich <m>\Delta u</m> und <m>\Delta x</m> Formen höheren Grades in <m>\varepsilon</m>, so würden wegen der Linearunabhängigkeit der Potenzprodukte der <m>\varepsilon</m> ganz ent-<!-- page 245 (PDF 249) -->sprechende Relationen<fn xml:id="noether-1918-2-corrected-8">The original prints <q>Relationeu</q>, an apparent typo.</fn> <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref>, nur in größerer Anzahl folgen, aus denen nach der Umkehrung Invarianz von <m>I</m> folgt gegenüber einer Gruppe, deren infinitesimale Transformationen die Parameter <em>linear</em> enthalten. Soll diese Gruppe genau <m>\varrho</m> Parameter enthalten, so müssen zwischen den ursprünglich durch die Glieder höheren Grades in <m>\varepsilon</m> erhaltenen Divergenzrelationen lineare <em>Abhängigkeiten</em> bestehen.
+        </p>
+
+        <p>
+            Es sei noch bemerkt, daß in dem Fall, wo <m>\Delta x</m> und <m>\Delta u</m> auch Ableitungen der <m>u</m> enthalten, die endlichen Transformationen von unendlich vielen Ableitungen der <m>u</m> abhängen können; denn die Integration von <xref ref="noether-1918-2-eq-17" text="custom">(17)</xref> führt in diesem Fall bei der Bestimmung von <m>\frac{d^2 x_i}{dt^2}, \frac{d^2 u_i}{dt^2}</m> auf <m>\Delta\Bigl(\frac{\partial u}{\partial x_{\varkappa}}\Bigr) = \frac{\partial \Delta u}{\partial x_{\varkappa}} - \sum_{\lambda} \frac{\partial u}{\partial x_{\lambda}}\frac{\partial \Delta x_{\lambda}}{\partial x_{\varkappa}}</m>, so daß die Anzahl der Ableitungen von <m>u</m> im allgemeinen bei jedem Schritt wächst. Ein Beispiel bietet etwa:
+            <md>
+                <!-- The page prints "ψ . x" and "x . ε" with a low dot; written \cdot. -->
+                <mrow>f = \tfrac{1}{2}u'^2; \quad \psi = -u''; \quad \psi \cdot x = \frac{d}{dx}(u - u'x); \quad \bar{\delta} u = x \cdot \varepsilon;</mrow>
+                <mrow>\Delta x = \frac{-2u}{u'^2}\varepsilon; \quad \Delta u = \Bigl(x - \frac{2u}{u'}\Bigr) \cdot \varepsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Da die Lagrangeschen Ausdrücke<fn xml:id="noether-1918-2-corrected-9">The original prints <q>Ausdrück</q>, an apparent typo.</fn> einer Divergenz identisch verschwinden, zeigt die Umkehrung schließlich noch das folgende: Gestattet <m>I</m> eine <m>\mathfrak{G}_{\varrho}</m>, so gestattet jedes Integral, das sich von <m>I</m> nur um ein Randintegral, d. h. ein Integral über eine<fn xml:id="noether-1918-2-corrected-10">The original prints <q>über ein Divergenz</q>, an apparent typo.</fn> Divergenz unterscheidet, ebenfalls eine <m>\mathfrak{G}_{\varrho}</m> mit denselben <m>\bar{\delta} u</m>, deren infinitesimalen Transformationen im allgemeinen Ableitungen der <m>u</m> enthalten werden. So gestattet etwa entsprechend dem obigen Beispiel: <m>f^* = \tfrac{1}{2}\Bigl\{u'^2 - \frac{d}{dx}\Bigl(\frac{u^2}{x}\Bigr)\Bigr\}</m><!-- UNREADABLE: PDF page 249, the exponent of u in u^2/x is printed as a black blot; 2 is supplied, as the mathematics requires (f* = ½(u' − u/x)², invariant under Δu = xε). --> die infinitesimale Transformation <m>\Delta u = x\varepsilon</m>, <m>\Delta x = 0</m>; während in den <m>f</m> entsprechenden infinitesimalen Transformationen Ableitungen der <m>u</m> auftreten.
+        </p>
+
+        <p>
+            Geht man zum <em>Variationsproblem</em> über; d. h. setzt man <m>\psi_i = 0</m><!-- Original: footnote 1, page 245 --><fn xml:id="noether-1918-2-fn-feldgleichungen"><m>\psi_i = 0</m> oder etwas allgemeiner <m>\psi_i = T_i</m>, wo <m>T_i</m> neu hinzutretende Funktionen sind, werden in der Physik als <q><term>Feldgleichungen</term></q> bezeichnet. Im Fall <m>\psi_i = T_i</m> gehen die Identitäten <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> in Gleichungen: <m>\operatorname{Div} B^{(\lambda)} = \sum T_i \bar{\delta} u_i^{(\lambda)}</m> über, die in der Physik auch noch als Erhaltungssätze bezeichnet werden.</fn>, so geht <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> über in die Gleichungen: <m>\operatorname{Div} B^{(1)} = 0, \ldots</m>; <m>\operatorname{Div} B^{(\varrho)} = 0</m>, die vielfach als <q>Erhaltungssätze</q> bezeichnet werden. Im eindimensionalen Fall folgt daraus: <m>B^{(1)} = \text{const}; \ldots, B^{(\varrho)} = \text{const}</m>; und hierbei enthalten die <m>B</m> höchstens <m>(2\varkappa - 1)</m>te Ableitungen der <m>u</m> (nach <xref ref="noether-1918-2-eq-6" text="custom">(6)</xref>), sobald <m>\Delta u</m> und <m>\Delta x</m> keine höheren Ableitungen als die in <m>f</m> auftretenden <m>\varkappa</m>-ten enthalten. Da in <m>\psi</m> im allgemeinen <m>2\varkappa</m>-te <!-- page 246 (PDF 250) -->Ableitungen auftreten<!-- Original: footnote 1, page 246 --><fn>Sobald <m>f</m> nichtlinear in den <m>\varkappa</m>-ten Ableitungen ist.</fn>, hat man also <em>die Existenz von <m>\varrho</m> ersten Integralen</em>. Daß unter diesen nicht-lineare Abhängigkeiten bestehen können, zeigt wieder das obige <m>f</m>. Den linear-unabhängigen <m>\Delta u = \varepsilon_1</m>, <m>\Delta x = \varepsilon_2</m> entsprechen die linear-unabhängigen Relationen: <m>u'' = \frac{d}{dx}u'</m>; <m>u'' \cdot u' = \frac{1}{2}\frac{d}{dx}(u')^2</m>; während zwischen den ersten Integralen <m>u' = \text{const.}</m>; <m>u'^2 = \text{const.}</m> eine nichtlineare Abhängigkeit besteht. Dabei handelt es sich um den elementaren Fall, daß <m>\Delta u</m>, <m>\Delta x</m> keine Ableitungen der <m>u</m> enthalten<!-- Original: footnote 2, page 246 --><fn>Sonst hat man noch <m>u'^{\lambda} = \text{const.}</m> für jedes <m>\lambda</m>, entsprechend: <!-- Set as a display in the original; a footnote cannot hold a display. --><m>u'' \cdot (u')^{\lambda-1} = \frac{1}{\lambda}\frac{d}{dx}(u')^{\lambda}</m>.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="noether-1918-2-section-umkehrung-unendlich">
+        <title>Umkehrung im Fall der unendlichen Gruppe</title>
+
+        <p>
+            Vorerst sei gezeigt, daß die Annahme der Linearität von <m>\Delta x</m> und <m>\Delta u</m> keine Einschränkung vorstellt, was sich hier schon ohne Umkehrung aus der Tatsache ergibt, daß <m>\mathfrak{G}_{\infty\varrho}</m> von <m>\varrho</m> und nur<fn xml:id="noether-1918-2-reading-1">The original prints <q>von <m>\varrho</m> und nur willkürlichen Funktionen</q>, perhaps a misprint for <q>von <m>\varrho</m> und nur <m>\varrho</m> willkürlichen Funktionen</q>. The phrase means <q>on <m>\varrho</m> and only <m>\varrho</m> arbitrary functions</q>, as with <q><m>\varrho</m> und nur <m>\varrho</m> linear unabhängige</q> in § 3. <url href="https://github.com/Porism-library/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/issues/3" visual="the question on GitHub">See the question on GitHub</url></fn> willkürlichen Funktionen formal abhängt. Es zeigt sich nämlich, daß im nichtlinearen Fall bei Zusammensetzung der Transformationen, wobei die Glieder niedrigster Ordnung sich addieren, die Anzahl der willkürlichen Funktionen zunehmen würde. In der Tat, sei etwa
+            <md>
+                <!-- The Greek exponent ν in this display and below (p^ν, ν_1 ... ν_ϱ) is read as nu by its pointed foot; see the notes. -->
+                <mrow>y = A\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots; p\Bigr) \amp = x + \sum a(x, u, \ldots)\, p^{\nu} + b(x, u, \ldots)\, p^{\nu-1}\frac{\partial p}{\partial x}</mrow>
+                <mrow>\amp + c p^{\nu-2}\Bigl(\frac{\partial p}{\partial x}\Bigr)^2 + \cdots + d\Bigl(\frac{\partial p}{\partial x}\Bigr)^{\nu} + \cdots \qquad (p^{\nu} = (p^{(1)})^{\nu_1} \ldots (p^{(\varrho)})^{\nu_{\varrho}});</mrow>
+            </md>
+            und entsprechend <m>v = B\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots; p\Bigr)</m>, so kommt durch Zusammensetzung mit <m>z = A\Bigl(y, v, \frac{\partial v}{\partial y}, \cdots; q\Bigr)</m> für die Glieder niedrigster Ordnung:
+            <md>
+                <mrow>z = x + \sum a(p^{\nu} + q^{\nu}) \amp + b\Bigl\{p^{\nu-1}\frac{\partial p}{\partial x} + q^{\nu-1}\frac{\partial q}{\partial x}\Bigr\}</mrow>
+                <mrow>\amp + c\Bigl\{p^{\nu-2}\Bigl(\frac{\partial p}{\partial x}\Bigr)^2 + q^{\nu-2}\Bigl(\frac{\partial q}{\partial x}\Bigr)^2\Bigr\} + \cdots.</mrow>
+            </md>
+            Ist hier irgend ein von <m>a</m> und <m>b</m> verschiedener Koeffizient von Null verschieden, kommt also ein Term: <m>p^{\nu-\sigma}\Bigl(\frac{\partial p}{\partial x}\Bigr)^{\sigma} + q^{\nu-\sigma}\Bigl(\frac{\partial q}{\partial x}\Bigr)^{\sigma}</m> wirklich <!-- page 247 (PDF 251) -->für <m>\sigma \gt 1</m> vor, so läßt sich dieser nicht als Differentialquotient einer <em>einzigen</em> Funktion oder Potenzprodukt eines solchen schreiben; die Zahl der willkürlichen Funktionen hat also gegen die Voraussetzung zugenommen. Verschwinden alle von <m>a</m> und <m>b</m> verschiedenen Koeffizienten, so wird je nach den Werten der Exponenten <m>\nu_1 \ldots \nu_{\varrho}</m> der zweite Term der Differentialquotient des ersten (wie z. B. immer für eine <m>\mathfrak{G}_{\infty 1}</m>), so daß also tatsächlich Linearität eintritt; oder aber die Anzahl der willkürlichen Funktionen nimmt auch hier zu. <mdash/> Die infinitesimalen Transformationen genügen also wegen der <em>Linearität</em> der <m>p(x)</m> einem System linear partieller Differentialgleichungen; und da die Gruppeneigenschaft erfüllt ist, bilden sie eine <q>unendliche Gruppe infinitesimaler Transformationen</q> nach der Definition von Lie (Grundlagen, § 10).
+        </p>
+
+        <p>
+            Die <em>Umkehrung</em> ergibt sich nun ähnlich wie im Fall der endlichen Gruppe. Das Bestehen der Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> führt durch Multiplikation mit <m>p^{(\lambda)}(x)</m> und Addition vermöge der identischen Umformung <xref ref="noether-1918-2-eq-14" text="custom">(14)</xref> auf <m>\sum \psi_i \bar{\delta} u_i = \operatorname{Div}\Gamma</m>; und daraus folgt wie in <xref ref="noether-1918-2-section-umkehrung-endlich" text="custom">§ 3</xref> die Bestimmung von <m>\Delta x</m> und <m>\Delta u</m> und die Invarianz von <m>I</m> gegenüber diesen infinitesimalen Transformationen, die tatsächlich linear von <m>\varrho</m> willkürlichen Funktionen und ihren Ableitungen bis zur <m>\sigma</m>-ten Ordnung abhängen. Daß diese infinitesimalen Transformationen, wenn sie keine Ableitungen <m>\frac{\partial u}{\partial x}, \cdots</m> enthalten, sicher eine Gruppe bilden, folgt wie in <xref ref="noether-1918-2-section-umkehrung-endlich" text="custom">§ 3</xref> daraus, daß sonst durch Zusammensetzung <em>mehr</em> willkürliche Funktionen auftreten würden, während es nach Annahme nur <m>\varrho</m> Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> geben soll; sie bilden also eine <q>unendliche Gruppe von infinitesimalen Transformationen</q>. Eine solche besteht aber (Grundlagen, Theorem VII, S. 391) aus den allgemeinsten infinitesimalen Transformationen einer gewissen dadurch definierten im Lieschen Sinne <q>unendlichen Gruppe <m>\mathfrak{G}</m> von endlichen Transformationen</q>. Jede endliche Transformation wird dabei aus infinitesimalen erzeugt (Grundlagen, § 7)<!-- Original: footnote 1, page 247 --><fn>Daraus folgt insbesondere, daß die aus den infinitesimalen Transformationen <m>\Delta x</m>, <m>\Delta u</m> einer <m>\mathfrak{G}_{\infty\varrho}</m> erzeugte Gruppe <m>\mathfrak{G}</m> wieder auf <m>\mathfrak{G}_{\infty\varrho}</m> zurückführt. Denn <m>\mathfrak{G}_{\infty\varrho}</m> enthält keine von <m>\Delta x</m>, <m>\Delta u</m> verschiedenen, von willkürlichen Funktionen abhängenden infinitesimalen Transformationen, und kann auch keine davon unabhängigen, von Parametern abhängenden enthalten, da es sonst eine gemischte Gruppe wäre. Durch die infinitesimalen Transformationen sind aber nach dem obigen die endlichen bestimmt.</fn>, entsteht also durch Integration des simultanen Systems<fn xml:id="noether-1918-2-corrected-11">The original prints <m>u_i = v</m>, an apparent misprint. The condition is set for each function, like <m>x_i = y_i</m> above it, and (17) has <m>u_i = v_i</m>.</fn>:
+            <md>
+                \frac{dx_i}{dt} = \Delta x_i; \quad \frac{du_i}{dt} = \Delta u_i \quad \left(\begin{matrix} x_i = y_i \\ u_i = v_i \end{matrix} \ \text{für } t = 0\right),
+            </md>
+            <!-- page 248 (PDF 252) -->
+            wobei es aber nötig sein kann, die willkürlichen <m>p(x)</m> noch von <m>t</m> abhängig anzunehmen. <em><m>\mathfrak{G}</m> hängt also tatsächlich von <m>\varrho</m> willkürlichen Funktionen ab</em>; genügt es insbesondere, <m>p(x)</m> von <m>t</m> frei anzunehmen, so wird diese Abhängigkeit analytisch in den willkürlichen Funktionen <m>q(x) = t \cdot p(x)</m><!-- Original: footnote 1, page 248 --><fn>Die Frage, ob etwa immer dieser letztere Fall eintritt, ist in anderer Formulierung von Lie aufgeworfen worden (Grundlagen, § 7 und § 13 Schluß).</fn>. Treten Ableitungen <m>\frac{\partial u}{\partial x}, \cdots</m> auf, so kann es nötig sein, noch infinitesimale Transformation <m>\bar{\delta} u = 0</m>, <m>\operatorname{Div}(f \cdot \Delta x) = 0</m> zuzufügen, ehe man dieselben Schlüsse macht.
+        </p>
+
+        <p>
+            Es sei im Anschluß an ein Liesches Beispiel (Grundlagen, § 7) noch ein ziemlich allgemeiner Fall angegeben, wo man bis zu expliziten Formeln vordringen kann, die zugleich zeigen, daß die Ableitungen der willkürlichen Funktionen bis zur <m>\sigma</m>-ten Ordnung auftreten; wo die Umkehrung also vollständig ist. Es sind das solche Gruppen infinitesimaler Transformationen, denen die Gruppe <em>aller</em> Transformationen der <m>x</m> und dadurch <q>induzierter</q> Transformationen der <m>u</m> entspricht; d. h. solche Transformationen der <m>u</m>, bei denen <m>\Delta u</m> und folglich <m>u</m> nur von den in <m>\Delta x</m> auftretenden willkürlichen Funktionen abhängen; wobei noch angenommen sei, daß die Ableitungen <m>\frac{\partial u}{\partial x}, \cdots</m> in <m>\Delta u</m> nicht auftreten. Man hat also:
+            <md>
+                \Delta x_i = p^{(i)}(x); \quad \Delta u_i = \sum_{\lambda = 1}^{n}\Bigl\{a^{(\lambda)}(x, u)\, p^{(\lambda)} + b^{(\lambda)}\frac{\partial p^{(\lambda)}}{\partial x} + \cdots + c^{(\lambda)}\frac{\partial^{\sigma} p^{(\lambda)}}{\partial x^{\sigma}}\Bigr\}.
+            </md>
+            Da die infinitesimale Transformation <m>\Delta x = p(x)</m> jede Transformation <m>x = y + g(y)</m> mit willkürlichem <m>g(y)</m> erzeugt, läßt sich insbesondere <m>p(x)</m> so von <m>t</m> abhängig bestimmen, daß die eingliedrige Gruppe erzeugt wird:
+            <md>
+                <!-- Original: (18) -->
+                <mrow xml:id="noether-1918-2-eq-18" number="yes">x_i = y_i + t \cdot g_i(y),</mrow>
+            </md>
+            die für <m>t = 0</m> in die Identität, für <m>t = 1</m> in die gesuchte <m>x = y + g(y)</m> übergeht. Durch Differentiation von <xref ref="noether-1918-2-eq-18" text="custom">(18)</xref> folgt nämlich:
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="noether-1918-2-eq-19" number="yes">\frac{dx_i}{dt} = g_i(y) = p^{(i)}(x, t),</mrow>
+            </md>
+            wo sich <m>p(x, t)</m> aus <m>g(y)</m> durch Umkehrung von <xref ref="noether-1918-2-eq-18" text="custom">(18)</xref> bestimmt; und umgekehrt entsteht <xref ref="noether-1918-2-eq-18" text="custom">(18)</xref> aus <xref ref="noether-1918-2-eq-19" text="custom">(19)</xref> vermöge der Nebenbedingung <m>x_i = y_i</m> für <m>t = 0</m>, durch die das Integral eindeutig festgelegt ist. Vermöge <xref ref="noether-1918-2-eq-18" text="custom">(18)</xref> lassen sich in <m>\Delta u</m> die <m>x</m> durch die <q>Integrationskonstanten</q> <m>y</m> und durch <m>t</m> ersetzen; dabei treten die <m>g(y)</m> genau <!-- page 249 (PDF 253) -->bis zur <m>\sigma</m>-ten Ableitung auf, indem man in <m>\frac{\partial p}{\partial x} = \sum \frac{\partial g}{\partial y_{\varkappa}}\frac{\partial y_{\varkappa}}{\partial x}</m> die <m>\frac{\partial y}{\partial x}</m> durch <m>\frac{\partial x}{\partial y}</m> ausdrückt, allgemein <m>\frac{\partial^{\sigma} p}{\partial x^{\sigma}}</m> durch seinen Wert in <m>\frac{\partial g}{\partial y}, \ldots, \frac{\partial x}{\partial y}, \cdots \frac{\partial^{\sigma} x}{\partial y^{\sigma}}</m> ersetzt. Zur Bestimmung der <m>u</m> ergibt sich also das Gleichungssystem:
+            <md>
+                <!-- The dots between the second and third arguments are set unevenly, rising like a diagonal; written \cdots. -->
+                \frac{du_i}{dt} = F_i\Bigl(g(y), \frac{\partial g}{\partial y}, \cdots \frac{\partial^{\sigma} g}{\partial y^{\sigma}}, u, t\Bigr) \quad (u_i = v_i \text{ für } t = 0)
+            </md>
+            in dem nur <m>t</m> und <m>u</m> Variable sind, die <m>g(y), \ldots</m> aber dem Koeffizientenbereich angehören, sodaß die Integration ergibt:
+            <md>
+                u_i = v_i + B_i\Bigl(v, g(y), \frac{\partial g}{\partial y}, \cdots \frac{\partial^{\sigma} g}{\partial y^{\sigma}}, t\Bigr)_{t=1},
+            </md>
+            also Transformationen, <em>die genau von <m>\sigma</m> Ableitungen der willkürlichen Funktionen abhängen</em>. Die Identität ist darin nach <xref ref="noether-1918-2-eq-18" text="custom">(18)</xref> für <m>g(y) = 0</m> enthalten; und die Gruppeneigenschaft folgt daraus, daß das angegebene Verfahren <em>jede</em> Transformation <m>x = y + g(y)</m> liefert, wodurch die induzierte der <m>u</m> eindeutig festgelegt ist, die Gruppe <m>\mathfrak{G}</m> also erschöpft wird.
+        </p>
+
+        <p>
+            Aus der Umkehrung folgt noch nebenbei, daß es keine Einschränkung bedeutet, die willkürlichen Funktionen nur von den <m>x</m>, nicht von den <m>u, \frac{\partial u}{\partial x}, \cdots</m> abhängig anzunehmen. In letzterem Falle würden nämlich in der identischen Umformung <xref ref="noether-1918-2-eq-14" text="custom">(14)</xref>, also auch in <xref ref="noether-1918-2-eq-15" text="custom">(15)</xref>, außer den <m>p^{(\lambda)}</m> noch <m>\frac{\partial p^{(\lambda)}}{\partial u}, \frac{\partial p^{(\lambda)}}{\partial \frac{\partial u}{\partial x}}, \cdots</m> auftreten. Nimmt man nun sukzessive die <m>p^{(\lambda)}</m> als nullten, ersten, <m>\ldots</m> Grades in <m>u, \frac{\partial u}{\partial x}, \cdots</m> an, mit willkürlichen Funktionen von <m>x</m> als Koeffizienten, so kommen wieder Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref>, nur in größerer Anzahl; die aber nach der obigen Umkehrung durch Zusammenfassung mit nur von <m>x</m> abhängigen willkürlichen Funktionen auf den früheren Fall zurückführen. Ebenso zeigt man, daß gleichzeitigem Auftreten von Abhängigkeiten und davon unabhängigen Divergenzrelationen gemischte Gruppen entsprechen<!-- Original: footnote 1, page 249 (it runs on to page 250) --><fn>Wie in <xref ref="noether-1918-2-section-umkehrung-endlich" text="custom">§ 3</xref> folgt auch hier aus der Umkehrung, daß neben <m>I</m> auch jedes um ein Integral über eine Divergenz verschiedene Integral <m>I^*</m> ebenfalls eine unendliche Gruppe gestattet, mit denselben <m>\bar{\delta} u</m>, wobei aber <m>\Delta x</m> und <m>\Delta u</m> im allgemeinen Ableitungen der <m>u</m> enthalten werden. Ein solches Integral <m>I^*</m> hat Einstein in die allgemeine Relativitätstheorie eingeführt, um eine einfachere Fassung der Energiesätze zu erhalten; ich gebe die infinitesimalen Transformationen an, die <!-- page 250 (PDF 254), the footnote continues -->dieses <m>I^*</m> gestattet, indem ich mich in der Bezeichnung genau an <xref ref="klein-1918" text="custom">die zweite Kleinsche Note</xref> halte. Das Integral <m>I = \int\ldots\int K\, d\omega = \int\ldots\int \mathfrak{K}\, dS</m> gestattet die Gruppe <em>aller</em> Transformationen der <m>w</m> und die dadurch induzierte für die <m>g_{\mu\nu}</m>; dem entsprechen die Abhängigkeiten ((30)<!-- XREF: klein-1918, (30) --> bei Klein): <!-- The four formulas of this footnote set on lines of their own are displays in the original; a footnote cannot hold a display, so they are inline here. --><m>\sum \mathfrak{K}_{\mu\nu} g^{\mu\nu}_{\tau} + 2\sum \frac{\partial g^{\mu\sigma}\mathfrak{K}_{\mu\tau}}{\partial w^{\sigma}} = 0</m>. Nun wird: <m>I^* = \int\ldots\int \mathfrak{K}^*\, dS</m>, wo <m>\mathfrak{K}^* = \mathfrak{K} + \operatorname{Div}</m>, und folglich wird: <m>\mathfrak{K}^*_{\mu\nu} = \mathfrak{K}_{\mu\nu}</m>, wo <m>\mathfrak{K}^*_{\mu\nu}</m>, <m>\mathfrak{K}_{\mu\nu}</m> jeweils die Lagrangeschen Ausdrücke bedeuten. Die angegebenen Abhängigkeiten sind also auch solche für <m>\mathfrak{K}^*_{\mu\nu}</m>; und nach Multiplikation mit <m>p^{\tau}</m> und Addition ergibt sich durch die Umformungen der Produktdifferentiation rückwärts: <m>\sum \mathfrak{K}_{\mu\nu} p^{\mu\nu} + 2\operatorname{Div}(\sum g^{\mu\sigma}\mathfrak{K}_{\mu\tau} p^{\tau}) = 0</m>; <m>\delta\mathfrak{K}^* + \operatorname{Div}\Bigl(\sum 2g^{\mu\sigma}\mathfrak{K}_{\mu\tau} p^{\tau} - \frac{\partial \mathfrak{K}^*}{\partial g^{\mu\nu}_{\sigma}} p^{\mu\nu}\Bigr) = 0</m>. Durch Vergleichen mit der Lieschen Differentialgleichung: <m>\delta\mathfrak{K}^* + \operatorname{Div}(\mathfrak{K}^*\Delta w) = 0</m> folgt daraus: <m>\Delta w^{\sigma} = \frac{1}{\mathfrak{K}^*} \cdot \Bigl(\sum (2g^{\mu\sigma}\mathfrak{K}_{\mu\tau} p^{\tau} - \frac{\partial \mathfrak{K}^*}{\partial g^{\mu\nu}_{\sigma}} p^{\mu\nu}\Bigr)</m>; <m>\Delta g^{\mu\nu} = p^{\mu\nu} + \sum g^{\mu\nu}_{\sigma}\Delta w^{\sigma}</m> als infinitesimale Transformationen, die <m>I^*</m> gestattet. Diese infinitesimalen Transformationen hängen also von den ersten und zweiten Ableitungen der <m>g^{\mu\nu}</m> ab, und enthalten die willkürlichen <m>p</m> bis zur ersten Ableitung.</fn><fn xml:id="noether-1918-2-corrected-12">The original prints <m>\frac{\partial g^{\mu\nu}\mathfrak{K}_{\mu\tau}}{\partial w^{\sigma}}</m>, an apparent misprint. Only <m>\tau</m> may stay free in this identity, so the derivative index <m>\sigma</m> must be summed against the numerator, as in <m>\operatorname{Div}(\sum g^{\mu\sigma}\mathfrak{K}_{\mu\tau} p^{\tau})</m> derived from it.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="noether-1918-2-section-invarianz-bestandteile">
+        <title>Invarianz der einzelnen Bestandteile der Relationen</title>
+
+        <p>
+            Spezialisiert man die Gruppe <m>\mathfrak{G}</m> auf den einfachsten, gewöhnlich betrachteten Fall dadurch, daß man in den Transformationen keine Ableitungen der <m>u</m> zuläßt, und daß die transformierten unabhängigen Variabeln nur von den <m>x</m>, nicht von den <m>u</m> abhängen, so kann man auf Invarianz der einzelnen Bestandteile in den Formeln schließen. Vorerst ergibt sich nach bekannten Schlüssen die Invarianz von <m>\int\ldots\int(\sum \psi_i \delta u_i)\, dx</m>; also die relative Invarianz von <m>\sum \psi_i \delta u_i</m><!-- Original: footnote 1, page 250 --><fn>D. h. <m>\sum \psi_i \delta u_i</m> nimmt bei Transformationen einen Faktor an, was in der algebraischen Invariantentheorie immer als <term>relative Invarianz</term> bezeichnet wurde.</fn><fn xml:id="noether-1918-2-corrected-13">The original prints <q>Tansformationen</q>, an apparent typo.</fn>, unter <m>\delta</m> irgend eine Variation verstanden. Man hat nämlich einerseits:
+            <md>
+                \delta I = \int\ldots\int \delta f\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots\Bigr)\, dx = \int\ldots\int \delta f\Bigl(y, v, \frac{\partial v}{\partial y}, \cdots\Bigr)\, dy,
+            </md>
+            anderseits für am Rande verschwindendes <m>\delta u, \delta\frac{\partial u}{\partial x}, \cdots</m>, dem wegen der linearen, homogenen Transformation der <m>\delta u, \delta\frac{\partial u}{\partial x}, \cdots</m> auch am Rande verschwindendes <m>\delta v, \delta\frac{\partial v}{\partial y}, \cdots</m> entspricht<fn xml:id="noether-1918-2-corrected-14">The original prints <m>\delta f\Bigl(y, v, \frac{\partial v}{\partial x}, \cdots\Bigr)</m>, an apparent misprint. In the new variables the argument is <m>\partial v/\partial y</m>, as in the formula for <m>\delta I</m> just before and in <m>dy</m> on the same line.</fn>:
+            <md>
+                <!-- The comma after ∂v/∂x in the second line is printed broken. -->
+                <mrow>\int\cdots\int \delta f\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots\Bigr)\, dx \amp = \int\cdots\int (\sum \psi_i(u, \ldots)\, \delta u_i)\, dx;</mrow>
+                <mrow>\int\cdots\int \delta f\Bigl(y, v, \frac{\partial v}{\partial y}, \cdots\Bigr)\, dy \amp = \int\cdots\int (\sum \psi_i(v, \ldots)\, \delta v_i)\, dy,</mrow>
+            </md>
+            <!-- page 251 (PDF 255) -->
+            folglich für am Rande verschwindendes <m>\delta u, \delta\frac{\partial u}{\partial x}, \cdots</m>:
+            <md>
+                <mrow>\int\cdots\int (\sum \psi_i(u, \ldots)\, \delta u_i)\, dx \amp = \int\cdots\int (\sum \psi_i(v, \ldots)\, \delta v_i)\, dy</mrow>
+                <mrow>\amp = \int\cdots\int (\sum \psi_i(v, \ldots)\, \delta v_i)\Bigl|\frac{\partial y_i}{\partial x_{\varkappa}}\Bigr|\, dx.</mrow>
+            </md>
+            Drückt man im dritten Integral <m>y, v, \delta v</m> durch <m>x, u, \delta u</m> aus, und setzt es dem ersten gleich, so hat man also eine Relation
+            <md>
+                \int\cdots\int (\sum \chi_i(u, \ldots)\, \delta u_i)\, dx = 0
+            </md>
+            für am Rande verschwindendes, sonst willkürliches <m>\delta u</m>, und hieraus folgt bekanntlich das Verschwinden des Integranden für beliebiges <m>\delta u</m>; es gilt also <em>identisch in <m>\delta u</m></em> die Relation:
+            <md>
+                \sum \psi_i(u, \ldots)\, \delta u_i = \Bigl|\frac{\partial y_i}{\partial x_{\varkappa}}\Bigr| (\sum \psi_i(v, \ldots)\, \delta v_i),
+            </md>
+            die die <em>relative</em> Invarianz von <m>\sum \psi_i \delta u_i</m> und folglich die Invarianz von <m>\int\cdots\int(\sum \psi_i \delta u_i)\, dx</m> aussagt<!-- Original: footnote 1, page 251 --><fn>Diese Schlüsse versagen, wenn <m>y</m> auch von den <m>u</m> abhängt, da dann <m>\delta f\Bigl(y, v, \frac{\partial v}{\partial y}, \cdots\Bigr)</m> auch Glieder <m>\sum \frac{\partial f}{\partial y}\delta y</m> enthält, die Divergenzumformung also nicht auf die Lagrangeschen Ausdrücke führt, ebenso wenn man Ableitungen der <m>u</m> zuläßt; dann werden nämlich die <m>\delta v</m> lineare Kombinationen von <m>\delta u, \delta\frac{\partial u}{\partial x}, \cdots</m>, führen also erst nach einer weiteren Divergenzumformung auf eine Identität <m>\int\cdots\int(\sum \chi_i(u, \ldots)\, \delta u)\, dx = 0</m>, sodaß rechts wieder nicht die Lagrangeschen Ausdrücke auftreten. <!-- New paragraph of the same footnote in the original; a footnote holds no paragraphs. --> Die Frage, ob aus der Invarianz von <m>\int\ldots\int(\sum \psi_i \delta u_i)\, dx</m> auch schon auf das Bestehen von Divergenzrelationen geschlossen werden kann, ist nach der Umkehrung gleichbedeutend damit, ob daraus auf die Invarianz von <m>I</m> geschlossen werden kann gegenüber einer Gruppe, die nicht notwendig auf dieselben <m>\Delta u</m>, <m>\Delta x</m>, wohl aber auf dieselben <m>\bar{\delta} u</m> führt. Im Spezialfall des einfachen Integrals und nur erster Ableitungen in <m>f</m> kann man bei der endlichen Gruppe aus der Invarianz der Lagrangeschen Ausdrücke auf die Existenz erster Integrale schließen (vergl. z. B. Engel, <pubtitle>Gött. Nachr.</pubtitle> 1916, S. 270).</fn>.
+        </p>
+
+        <p>
+            Um dies auf die abgeleiteten Divergenzrelationen und Abhängigkeiten anzuwenden, ist zuerst nachzuweisen, daß das aus den <m>\Delta u</m>, <m>\Delta x</m> abgeleitete <m>\bar{\delta} u</m> tatsächlich den Transformationsgesetzen für die Variation <m>\delta u</m> genügt, sobald nur die Parameter, bezw. willkürlichen Funktionen in <m>\bar{\delta} v</m> so bestimmt werden, wie sie der ähnlichen Gruppe der infinitesimalen Transformationen in <m>y, v</m> entsprechen. Bezeichnet <m>\mathfrak{T}_q</m> die Transformation, die <m>x, u</m> überführt in <m>y, v</m>; <m>\mathfrak{T}_p</m> eine infinitesimale in <m>x, u</m>, so ist die dazu ähnliche in <m>y, v</m> gegeben durch <m>\mathfrak{T}_r = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}</m><fn xml:id="noether-1918-2-corrected-15">The original prints <m>\mathfrak{T} = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}</m>, an apparent misprint. The sentence goes on <q>wo also die Parameter ... <m>r</m> sich aus <m>p</m> und <m>q</m> bestimmen</q>, and the next page writes <m>\mathfrak{T}_r = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}</m>.</fn>, wo also die Parameter, bezw. will-<!-- page 252 (PDF 256) -->kürlichen Funktionen <m>r</m> sich aus <m>p</m> und <m>q</m> bestimmen. In Formeln drückt sich das so aus:
+            <md>
+                <mrow>\mathfrak{T}_p\colon\ \xi = x + \Delta x(x, p); \amp \quad u^* = u + \Delta u(x, u, p);</mrow>
+                <mrow>\mathfrak{T}_q\colon\ y = A(x, q); \amp \quad v = B(x, u, q);</mrow>
+                <mrow>\mathfrak{T}_q\mathfrak{T}_p\colon\ \eta = A(x + \Delta x(x, p), q); \amp \quad v^* = B(x + \Delta x(p), u + \Delta u(p), q).</mrow>
+            </md>
+            Hieraus entsteht aber <m>\mathfrak{T}_r = \mathfrak{T}_q\mathfrak{T}_p\mathfrak{T}_q^{-1}</m>, also
+            <md>
+                \eta = y + \Delta y(r); \quad v^* = v + \Delta v(r),
+            </md>
+            indem man vermöge der Umkehrung von <m>\mathfrak{T}_q</m> die <m>x</m> als Funktionen der <m>y</m> betrachtet und nur die infinitesimalen Glieder berücksichtigt; also hat man die Identität:
+            <md>
+                <!-- Original: (20) -->
+                <mrow xml:id="noether-1918-2-eq-20" number="yes">\eta \amp = y + \Delta y(r) = y + \sum \frac{\partial A(x, q)}{\partial x}\Delta x(p);</mrow>
+                <mrow>v^* \amp = v + \Delta v(r) = v + \sum \frac{\partial B(x, u, q)}{\partial x}\Delta x(p) + \sum \frac{\partial B(x, u, q)}{\partial u}\Delta u(p).</mrow>
+            </md>
+            Ersetzt man hierin <m>\xi = x + \Delta x</m> durch <m>\xi - \Delta\xi</m>, wodurch also <m>\xi</m> wieder in <m>x</m> übergeht, also <m>\Delta x</m> verschwindet; so geht nach der ersten Formel <xref ref="noether-1918-2-eq-20" text="custom">(20)</xref> auch <m>\eta</m> wieder in <m>y = \eta - \Delta\eta</m> über; geht durch diese Substitution <m>\Delta u(p)</m> über in <m>\bar{\delta} u(p)</m>, so geht also auch <m>\Delta v(r)</m> über in <m>\bar{\delta} v(r)</m>, und die zweite Formel <xref ref="noether-1918-2-eq-20" text="custom">(20)</xref> gibt:
+            <md>
+                <mrow>v + \bar{\delta} v(y, v, \ldots r) \amp = v + \sum \frac{\partial B(x, u, q)}{\partial u}\bar{\delta} u(p),</mrow>
+                <mrow>\bar{\delta} v(y, v, \ldots r) \amp = \sum \frac{\partial B}{\partial u_{\varkappa}}\bar{\delta} u_{\varkappa}(x, u, p),</mrow>
+            </md>
+            <em>so daß also tatsächlich die Transformationsformeln für Variationen erfüllt sind, sobald nur <m>\bar{\delta} v</m> von den Parametern, bezw. willkürlichen Funktionen <m>r</m> abhängig angenommen wird</em><!-- Original: footnote 1, page 252 --><fn>Es zeigt sich wieder, daß <m>y</m> von <m>u</m> unabhängig angenommen werden muß usw., damit die Schlüsse gelten. Als Beispiel seien etwa die von Klein angegebenen <m>\delta g^{\mu\nu}</m> und <m>\delta q_{\varrho}</m> genannt, die den Transformationen für Variationen genügen sobald die <m>p</m> einer Vektortransformation unterworfen werden.</fn>.
+        </p>
+
+        <p>
+            Es folgt also insbesondere die relative Invarianz von <m>\sum \psi_i \bar{\delta} u_i</m>; also auch nach <xref ref="noether-1918-2-eq-12" text="custom">(12)</xref>, da die Divergenzrelationen auch in <m>y, v</m> erfüllt sind, die relative Invarianz von <m>\operatorname{Div} B</m>; und weiter nach <xref ref="noether-1918-2-eq-14" text="custom">(14)</xref> und <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> die relative Invarianz von <m>\operatorname{Div}\Gamma</m> und der mit den <m>p^{(\lambda)}</m> zusammengefaßten linken Seiten der Abhängigkeiten, wo immer in den transformierten Formeln die willkürlichen <m>p(x)</m> (bezw. die Parameter) durch die <m>r</m> zu ersetzen sind. Daraus ergibt sich noch die relative Invarianz von <m>\operatorname{Div}(B - \Gamma)</m>, also einer Divergenz eines <!-- page 253 (PDF 257) -->nicht identisch verschwindenden Funktionensystems <m>B - \Gamma</m>, dessen Divergenz identisch verschwindet.
+        </p>
+
+        <p>
+            Aus der relativen Invarianz von <m>\operatorname{Div} B</m> läßt sich im eindimensionalen Fall und bei endlicher Gruppe noch ein Schluß auf die Invarianz der ersten Integrale ziehen. Die der infinitesimalen Transformation entsprechende Parametertransformation wird nach <xref ref="noether-1918-2-eq-20" text="custom">(20)</xref> linear und homogen, und wegen der Umkehrbarkeit aller Transformationen werden auch die <m>\varepsilon</m> linear und homogen in den transformierten Parametern <m>\varepsilon^*</m>. Diese Umkehrbarkeit bleibt sicher erhalten, wenn man <m>\psi = 0</m> setzt, da in <xref ref="noether-1918-2-eq-20" text="custom">(20)</xref> keine Ableitungen der <m>u</m> auftreten. Durch Gleichsetzen der Koeffizienten der <m>\varepsilon^*</m> in
+            <md>
+                \operatorname{Div} B(x, u, \ldots \varepsilon) = \frac{dy}{dx} \cdot \operatorname{Div} B(y, v, \ldots \varepsilon^*)
+            </md>
+            werden somit auch die <m>\frac{d}{dy}B^{(\lambda)}(y, v, \ldots)</m><!-- The opening bracket of the superscript (λ) is not printed clearly. --> lineare<!-- A speck over the a of "lineare". -->, homogene Funktionen der <m>\frac{d}{dx}B^{(\lambda)}(x, u, \ldots)</m>, sodaß aus <m>\frac{d}{dx}B^{(\lambda)}(x, u, \ldots) = 0</m> oder <m>B^{(\lambda)}(x, u) = \text{const.}</m> auch folgt: <m>\frac{d}{dy}B^{(\lambda)}(y, v, \ldots) = 0</m> oder <m>B^{(\lambda)}(y, v) = \text{const.}</m> <em>Die <m>\varrho</m> ersten Integrale, die einer <m>\mathfrak{G}_{\varrho}</m> entsprechen, gestatten also jeweils die Gruppe</em>, so daß sich auch die weitere Integration vereinfacht. Das einfachste Beispiel hierzu ist, daß <m>f</m> von <m>x</m> oder einem <m>u</m> frei ist, was den infinitesimalen Transformation <m>\Delta x = \varepsilon</m>, <m>\Delta u = 0</m> bezw. <m>\Delta x = 0</m>, <m>\Delta u = \varepsilon</m> entspricht. Es wird <m>\bar{\delta} u = -\varepsilon\frac{du}{dx}</m> bezw. <m>\varepsilon</m>, und da <m>B</m> sich aus <m>f</m> und <m>\bar{\delta} u</m> durch Differentiation und rationale Verbindungen ableitet, ist es also auch frei von <m>x</m> bezw. <m>u</m> und gestattet die entsprechenden Gruppen<!-- Original: footnote 1, page 253 --><fn>In den Fällen, wo schon aus der Invarianz von <m>\int(\sum \psi_i \delta u_i)\, dx</m> die Existenz erster Integrale folgt, gestatten diese nicht die vollständige Gruppe <m>\mathfrak{G}_{\varrho}</m>; z. B. gestattet <m>\int(u'' \delta u)\, dx</m> die infinitesimale Transformation: <m>\Delta x = \varepsilon_2</m>; <m>\Delta u = \varepsilon_1 + x\varepsilon_3</m>; während das erste Integral <m>u - u'x = \text{const}</m>, das <m>\Delta x = 0</m>, <m>\Delta u = x\varepsilon_3</m> entspricht, die beiden andern infinitesimalen Transformationen nicht gestattet, da es sowohl <m>u</m> wie <m>x</m> explizit enthält. Diesem ersten Integral entsprechen eben infinitesimale Transformationen für <m>f</m>, die Ableitungen enthalten. Man sieht also, daß die Invarianz von <m>\int\ldots\int(\sum \psi_i\, \delta u_i)\, dx</m> jedenfalls weniger leistet als die Invarianz von <m>I</m>, was zu der in einer vorangehenden Anmerkung aufgeworfenen Frage zu bemerken ist.</fn><fn xml:id="noether-1918-2-corrected-16">The original prints <m>\int\ldots\int(\sum \psi_i\, du_i)\, dx</m>, an apparent misprint. The footnote compares this integral with the invariance of <m>\int(\sum \psi_i \delta u_i)\, dx</m> named in its first line.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 6 -->
+    <section xml:id="noether-1918-2-section-hilbert">
+        <title>Eine Hilbertsche Behauptung</title>
+
+        <p>
+            Aus dem Vorhergehenden ergibt sich schließlich noch der Beweis einer Hilbertschen Behauptung über den Zusammenhang des <!-- page 254 (PDF 258) -->Versagens eigentlicher Energiesätze mit <q>allgemeiner Relativität</q> (erste Kleinsche Note<!-- XREF: Klein's first note, Göttinger Nachrichten 1917; not in this book -->, <pubtitle>Göttinger Nachr.</pubtitle> 1917, Antwort, 1. Absatz), und zwar in verallgemeinerter gruppentheoretischer Fassung.
+        </p>
+
+        <p>
+            Es gestatte das Integral <m>I</m> eine <m>\mathfrak{G}_{\infty\varrho}</m>, und <m>\mathfrak{G}_{\sigma}</m> sei irgend eine durch Spezialisierung der willkürlichen Funktionen entstehende endliche Gruppe, also Untergruppe von <m>\mathfrak{G}_{\infty\varrho}</m>. Der unendlichen Gruppe <m>\mathfrak{G}_{\infty\varrho}</m> entsprechen dann Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref>, der endlichen <m>\mathfrak{G}_{\sigma}</m> Divergenzrelationen <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref>; und umgekehrt folgt aus dem Bestehen irgend welcher Divergenzrelationen die Invarianz von <m>I</m> gegenüber einer endlichen Gruppe, die dann und nur dann mit <m>\mathfrak{G}_{\sigma}</m> identisch ist, wenn die <m>\bar{\delta} u</m> lineare Kombinationen der sich aus <m>\mathfrak{G}_{\sigma}</m> ergebenden sind. Die Invarianz gegenüber <m>\mathfrak{G}_{\sigma}</m> kann also zu keinen von <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> verschiedenen Divergenzrelationen führen. Da aber aus dem Bestehen von <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> die Invarianz von <m>I</m> gegenüber den infinitesimalen Transformationen <m>\Delta u</m>, <m>\Delta x</m> von <m>\mathfrak{G}_{\infty\varrho}</m> bei <em>beliebigem</em> <m>p(x)</m> folgt, so folgt daraus insbesondere schon die Invarianz gegenüber den daraus durch Spezialisierung entstehenden infinitesimalen Transformationen von <m>\mathfrak{G}_{\sigma}</m>, und folglich gegenüber <m>\mathfrak{G}_{\sigma}</m>. Die Divergenzrelationen <m>\sum \psi_i \bar{\delta} u_i^{(\lambda)} = \operatorname{Div} B^{(\lambda)}</m> müssen also Folgen der Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> sein, welch letztere sich auch schreiben lassen: <m>\sum \psi_i a_i^{(\lambda)} = \operatorname{Div}\chi^{(\lambda)}</m>, wo die <m>\chi^{(\lambda)}</m> lineare Verbindungen der Lagrangeschen Ausdrücke und ihrer Ableitungen sind. Da die <m>\psi</m> sowohl in <xref ref="noether-1918-2-eq-13" text="custom">(13)</xref> wie in <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> linear eingehen, müssen die Divergenzrelationen also insbesondere <em>lineare</em> Kombinationen der Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> sein; somit kommt <m>\operatorname{Div} B^{(\lambda)} = \operatorname{Div}(\sum \alpha \cdot \chi^{(\varkappa)})</m>; und die <m>B^{(\lambda)}</m> selbst setzen sich also linear aus den <m>\chi</m>, d. h. den Lagrangeschen Ausdrücken und ihren Ableitungen zusammen, und aus Funktionen, deren Divergenz identisch verschwindet, wie etwa die am Schluß von <xref ref="noether-1918-2-section-divergenzrelationen" text="custom">§ 2</xref> auftretenden <m>B - \Gamma</m>, für welche <m>\operatorname{Div}(B - \Gamma) = 0</m>, und wo die Divergenz zugleich Invarianteneigenschaft hat. Divergenzrelationen, bei denen sich die <m>B^{(\lambda)}</m> auf die angegebene Art aus den Lagrangeschen Ausdrücken und ihren Ableitungen zusammensetzen lassen, will ich als <q><term>uneigentliche</term></q>, alle übrigen als <q><term>eigentliche</term></q> bezeichnen.
+        </p>
+
+        <p>
+            Sind umgekehrt die Divergenzrelationen lineare Verbindungen der Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref>, also <q>uneigentliche</q>, so folgt die Invarianz gegenüber <m>\mathfrak{G}_{\sigma}</m> aus der gegenüber <m>\mathfrak{G}_{\infty\varrho}</m>; <m>\mathfrak{G}</m><fn xml:id="noether-1918-2-reading-2">The original prints <m>\mathfrak{G}</m> wird Untergruppe, perhaps a misprint for <m>\mathfrak{G}_{\sigma}</m> wird Untergruppe. The finite group in question is <m>\mathfrak{G}_{\sigma}</m>, named in the same sentence and in the theorem that follows. <url href="https://github.com/Porism-library/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/issues/3" visual="the question on GitHub">See the question on GitHub</url></fn> wird Untergruppe von <m>\mathfrak{G}_{\infty\varrho}</m>.
+        </p>
+
+        <!-- Original: unnumbered statement in spaced type, page 254 (run into the paragraph above) -->
+        <theorem xml:id="noether-1918-2-theorem-uneigentlich">
+            <statement>
+                <p>
+                    Die einer endlichen Gruppe <m>\mathfrak{G}_{\sigma}</m> entsprechenden Divergenzrelationen werden also dann und nur dann uneigentliche, wenn <m>\mathfrak{G}_{\sigma}</m> Untergruppe einer unendlichen Gruppe ist, der gegenüber <m>I</m> invariant ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Durch Spezialisierung der Gruppen ergibt sich hieraus die ursprüngliche Hilbertsche Behauptung. Unter <q><term>Verschiebungs<!-- page 255 (PDF 259) -->gruppe</term></q> sei die endliche Gruppe verstanden:
+            <md>
+                y_i = x_i + \varepsilon_i; \quad v_i(y) = u_i(x);
+            </md>
+            also:
+            <md>
+                \Delta x_i = \varepsilon_i, \quad \Delta u_i = 0, \quad \bar{\delta} u_i = -\sum_{\lambda} \frac{\partial u_i}{\partial x_{\lambda}}\varepsilon_{\lambda}.
+            </md>
+            Die Invarianz gegenüber der Verschiebungsgruppe sagt bekanntlich aus, daß in <m>I = \int\cdots\int f\Bigl(x, u, \frac{\partial u}{\partial x}, \cdots\Bigr)\, dx</m> die <m>x</m> nicht explizit in <m>f</m> auftreten. Die zugehörigen <m>n</m> Divergenzrelationen
+            <md>
+                \sum \psi_i \frac{\partial u_i}{\partial x_{\lambda}} = \operatorname{Div} B^{(\lambda)} \qquad (\lambda = 1, 2, \ldots n)
+            </md>
+            seien als <q><term>Energierelationen</term></q> bezeichnet, da die dem Variationsproblem entsprechenden <q>Erhaltungssätze</q> <m>\operatorname{Div} B^{(\lambda)} = 0</m> den <q>Energiesätzen</q>, die <m>B^{(\lambda)}</m> den <q>Energiekomponenten</q> entsprechen. Dann gilt also:
+        </p>
+
+        <!-- Original: unnumbered statement in spaced type, page 255 (run into the paragraph above) -->
+        <theorem xml:id="noether-1918-2-theorem-energierelationen">
+            <statement>
+                <p>
+                    Gestattet <m>I</m> die Verschiebungsgruppe, so werden die Energierelationen dann und nur dann uneigentliche, wenn <m>I</m> invariant ist gegenüber einer unendlichen Gruppe, die die Verschiebungsgruppe als Untergruppe enthält<!-- Original: footnote 1, page 255 --><fn>Die Energiesätze der klassischen Mechanik und ebenso die der alten <q>Relativitätstheorie</q> (wo <m>\sum dx^2</m> in sich übergeht), sind <q>eigentliche</q>, da hier keine unendlichen Gruppen auftreten.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Ein Beispiel von solchen unendlichen Gruppen ist gegeben durch die Gruppe <em>aller</em> Transformationen der <m>x</m> und solcher induzierter Transformationen der <m>u(x)</m>, in denen nur <em>Ableitungen</em> der willkürlichen Funktionen <m>p(x)</m> auftreten; die Verschiebungsgruppe entsteht durch die Spezialisierung <m>p^{(i)}(x) = \varepsilon_i</m>; doch muß unentschieden bleiben, ob damit <mdash/> und durch die durch Abänderung von <m>I</m> um ein Randintegral entstehenden Gruppen <mdash/> schon die allgemeinsten dieser Gruppen gegeben sind. Induzierte Transformationen der angegebenen Art entstehen etwa, indem man die <m>u</m> den Koeffiziententransformationen einer <q><term>totalen Differentialform</term></q> unterwirft, d. h. einer Form <m>\sum a\, d^{\lambda} x_i + \sum b\, d^{\lambda - 1} x_i\, dx_{\varkappa} + \cdots</m>, die außer den <m>dx</m> noch höhere Differentiale enthält; speziellere induzierte Transformationen, bei denen die <m>p(x)</m> nur in erster Ableitung auftreten, sind durch die Koeffiziententransformationen gewöhnlicher Differentialformen <m>\sum c\, dx_{i_1} \ldots dx_{i_{\lambda}}</m> gegeben, und diese hat man gewöhnlich nur betrachtet.
+        </p>
+
+        <p>
+            Eine weitere Gruppe der angegebenen Art <mdash/> die wegen des Auftretens des logarithmischen Gliedes keine Koeffiziententrans-<!-- page 256 (PDF 260) -->formation sein kann <mdash/> ist etwa die folgende:
+            <md>
+                <mrow>y = x + p(x); \quad v_i = u_i + \lg(1 + p'(x)) = u_i + \lg\frac{dy}{dx};</mrow>
+                <mrow>\Delta x = p(x); \quad \Delta u_i = p'(x); \quad \bar{\delta} u_i = p'(x) - u_i' p(x).</mrow>
+            </md>
+            <!-- The footnote mark 1) stands after "p'(x)" in the second line of the display above; a footnote cannot stand inside a display, so it is attached here. --><!-- Original: footnote 1, page 256 --><fn>Aus diesen infinitesimalen Transformationen berechnen sich die endlichen rückwärts nach der in <xref ref="noether-1918-2-section-umkehrung-unendlich" text="custom">§ 4</xref>, Schluß angegebenen Methode.</fn>
+            Die Abhängigkeiten <xref ref="noether-1918-2-eq-16" text="custom">(16)</xref> werden hier:
+            <md>
+                \sum_i \Bigl(\psi_i u_i' + \frac{d\psi_i}{dx}\Bigr) = 0,
+            </md>
+            die uneigentlichen Energierelationen werden:
+            <md>
+                \sum \Bigl(\psi_i u_i' + \frac{d(\psi_i + \text{const.})}{dx}\Bigr) = 0.
+            </md>
+            Ein einfachstes invariantes Integral der Gruppe ist:
+            <md>
+                I = \int \frac{e^{-2u_1}}{u_1' - u_2'}\, dx.
+            </md>
+            Das allgemeinste <m>I</m> bestimmt sich durch Integration der Lieschen Differentialgleichung <xref ref="noether-1918-2-eq-11" text="custom">(11)</xref>:
+            <md>
+                \bar{\delta} f + \frac{d}{dx}(f \cdot \Delta x) = 0,
+            </md>
+            die durch Einsetzen der Werte für <m>\Delta x</m> und <m>\bar{\delta} u</m>, sobald man <m>f</m> als von nur ersten Ableitungen der <m>u</m> abhängig annimmt, übergeht in<fn xml:id="noether-1918-2-corrected-17">The original prints <m>\frac{\partial f}{\partial u_i''}</m>, an apparent misprint. With <m>f</m> depending only on first derivatives and <m>\bar{\delta} u_i = p' - u_i' p</m>, the term in <m>p''</m> comes only from <m>\frac{\partial f}{\partial u_i'}\bar{\delta} u_i'</m>.</fn>
+            <md>
+                \frac{\partial f}{\partial x}p(x) + \Bigl\{\sum \frac{\partial f}{\partial u_i} - \frac{\partial f}{\partial u_i'}u_i' + f\Bigr\}p'(x) + \Bigl\{\sum \frac{\partial f}{\partial u_i'}\Bigr\}p''(x) = 0
+            </md>
+            (identisch in <m>p(x)</m>, <m>p'(x)</m>, <m>p''(x)</m>). Dieses Gleichungssystem besitzt<!-- The final t of "besitzt" is printed broken. --> schon für zwei Funktionen <m>u(x)</m> Lösungen, die die Ableitungen<fn xml:id="noether-1918-2-corrected-18">The original prints <q>Ableitungeu</q>, an apparent typo.</fn> wirklich enthalten, nämlich<fn xml:id="noether-1918-2-corrected-19">The original prints <m>(n_1' - u_2')</m>, an apparent misprint. The unknowns are the two functions <m>u_1, u_2</m>, and the same factor <m>u_1' - u_2'</m> stands in the second argument of <m>\Phi</m> and in the invariant integral above.</fn>:
+            <md>
+                f = (u_1' - u_2')\, \Phi\Bigl(u_1 - u_2, \frac{e^{-u_1}}{u_1' - u_2'}\Bigr),
+            </md>
+            wo <m>\Phi</m> eine willkürliche Funktion der angegebenen Argumente bedeutet.
+        </p>
+
+        <p>
+            Hilbert spricht seine Behauptung so aus, daß das Versagen eigentlicher Energiesätze ein charakteristisches<fn xml:id="noether-1918-2-corrected-20">The original prints <q>charakterisches</q>, an apparent typo.</fn> Merkmal der <q>allgemeinen Relativitätstheorie</q> sei. Damit diese Behauptung wörtlich gilt, ist also die Bezeichnung <q>allgemeine Relativität</q> weiter als <!-- page 257 (PDF 261) -->gewöhnlich zu fassen, auch auf die vorangehenden von <m>n</m> willkürlichen Funktionen abhängenden Gruppen auszudehnen<!-- Original: footnote 1, page 257 --><fn>Hiermit ist wieder die Richtigkeit einer Bemerkung von Klein bestätigt, daß die in der Physik übliche Bezeichnung <q>Relativität</q> zu ersetzen sei durch <q>Invarianz relativ zu einer Gruppe</q>. (<articletitle>Über die geometrischen Grundlagen der Lorentzgruppe</articletitle>. <pubtitle>Jhrber. d. d. Math. Vereinig.</pubtitle> Bd. 19, S. 287, 1910; abgedruckt in der <pubtitle>phys. Zeitschrift</pubtitle>.)</fn>.
+        </p>
+    </section>
 </chapter>

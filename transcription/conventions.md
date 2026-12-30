@@ -15,4 +15,11 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **ϱ / ρ**: The rho of this type is the curly open-tailed form ϱ. Write \varrho. No other rho was seen. Write: `\varrho`. (see PDF 149, 464)
 - **ε / ∈**: The epsilon is the rounded, open form (like a reversed 3). Write \varepsilon. No element sign ∈ was seen in the mathematics of this volume; membership is said in words. Write: `\varepsilon`. (see PDF 244, 464)
 - **a / α**: α (Voigt's direction cosines, PDF 149) is a rounded loop with no upright stem, open to the right with a small tail. Italic a (Noether, PDF 244) has a closed bowl and a right-hand stem. The two were not zoomed side by side in one formula, so a reviewer should confirm. Write: `a, \alpha`. (see PDF 149, 244) **Not settled: a reviewer decides; until then, flag each occurrence.**
-- **v / ν**: Klein's Greek index ν (in μν) is pointed at the foot and slightly rounded at the left. No place with an italic v beside it was zoomed, so this is not settled. In Klein the indices are Greek (μ, ν, σ, τ) by context. Write: `v, \nu`. (see PDF 181) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **v / ν**: Klein's Greek index ν (in μν) is pointed at the foot and slightly rounded at the left. No place with an italic v beside it was zoomed, so this is not settled. In Klein the indices are Greek (μ, ν, σ, τ) by context. Write: `v, \nu`. (see PDF 181) **Not settled: a reviewer decides; until then, flag each occurrence.** Settled for Noether (PDF 251, both on one page): the exponents ν_1 … ν_ϱ have a hooked left stroke and a pointed foot, while the italic v of "u_i = v" is round at the foot. Read the pointed form as ν, the round one as v.
+- **ϰ / φ**: The kappa of this type is the curly form ϰ, and the phi is the open loop form. Write: `\varkappa, \varphi`. (see PDF 242, 247)
+- **Low product dot**: A dot on the baseline between factors ("f . Δx", "u″ . u′") is a product sign. Write `\cdot`; keep `\ldots` and `\cdots` for rows of dots. (see PDF 245, 249)
+
+## Markup
+
+- **Letterspaced names**: Personal names set in spaced type (Klein, Hilbert, Lie, …) are house style, not emphasis: set them plain. Other spaced words are `em`, or `term` where they are defined. (see PDF 239)
+- **Displays in footnotes**: A footnote cannot hold an `md`. Set a display printed inside a footnote as inline `m`, with a comment saying it is a display in the original. (see PDF 250, 254)
